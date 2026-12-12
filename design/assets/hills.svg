@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" preserveAspectRatio="none">
+  <defs>
+    <path id="tree" d="M0 1v-18m-2 11-4-4m6 2 5-6" stroke="#52582b" stroke-width="2"/>
+    <g id="grove" fill="#52582b">
+      <use href="#tree"/>
+      <path d="M-2-8c-11 1-9-9-5-9q4-10 10-3 7-1 6 6-2 5-11 6"/>
+    </g>
+  </defs>
+  <circle cx="290" cy="58" r="40" fill="#ffc736"/>
+  <path fill="#fbd67e" d="M0 30Q45 24 112 53T229 58T340 45L400 30V100H0"/>
+  <path fill="#d6dd70" d="M0 6C60 7 105 73 184 74S336 30 400 35V100H0"/>
+  <path fill="#8f7e18" d="M0 26C68 27 101 90 210 80S331 12 400 9V100H0"/>
+  <path fill="#ffc736" d="M0 45C67 44 104 94 214 86S336 25 400 26V100H0"/>
+  <path fill="#d6dd70" d="M0 62C70 60 110 100 228 90S343 43 400 40V100H0"/>
+  <path fill="#4b9960" d="M0 83Q48 77 110 94C300 115 322 57 400 57V100H0"/>
+  <use href="#grove" transform="translate(48 38) scale(1.25)"/>
+  <use href="#grove" transform="translate(63 44) scale(.72)"/>
+  <use href="#grove" transform="translate(342 60) scale(1.1)"/>
+  <use href="#grove" transform="translate(357 54) scale(.68)"/>
+</svg>

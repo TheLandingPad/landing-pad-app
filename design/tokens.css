@@ -1,0 +1,63 @@
+@font-face {
+  font-family: Fraunces;
+  src: url("fonts/fraunces.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/dm-sans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+:root {
+  --cream: #fffff9;
+  --olive: #5c5f30;
+  --citron: #d6dd70;
+  --ochre: #8f7e18;
+  --gold: #ffc736;
+  --gum: #4b9960;
+  --clay: #b46211;
+
+  --paper: var(--cream);
+  --canvas: #f3f0e3;
+  --ink: #32351e;
+  --quiet: #606348;
+  --brand: var(--olive);
+  --on-brand: var(--cream);
+  --urgent: #973923;
+  --on-urgent: #fffdf5;
+  --alert: #fce9dd;
+  --sage: #e3eddc;
+  --honey: #fff0c5;
+  --lime: #f0f2cc;
+  --peach: #fae7d3;
+  --line: #dedfce;
+  --focus: #13636c;
+  --heading: Fraunces, Georgia, serif;
+  --body: "DM Sans", system-ui, sans-serif;
+  --gap: 12px;
+  --gutter: 20px;
+  --radius: 18px;
+  --target: 48px;
+}
+
+[data-theme="night"] {
+  color-scheme: dark;
+  --paper: #20251b;
+  --canvas: #13170f;
+  --ink: #fffceb;
+  --quiet: #c8cab6;
+  --brand: var(--citron);
+  --on-brand: #20251b;
+  --urgent: #ffb399;
+  --on-urgent: #442013;
+  --alert: #432d25;
+  --sage: #283e30;
+  --honey: #463920;
+  --lime: #343b23;
+  --peach: #433125;
+  --line: #4d533e;
+  --focus: #8ae7e4;
+}
