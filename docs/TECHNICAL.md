@@ -6,7 +6,7 @@ The [product requirements](PRD.md) define release scope. Keep the [interactive m
 
 ## Crew build 0.1
 
-The [local build](../README.md#run-the-app) uses React, TypeScript, hash routes and Vite. It shares styles, artwork and twelve profile drafts with the design gallery. The app omits the anonymous dose example, keeps all pair assessments unknown and uses two local historical SVGs without location access.
+The [local build](../README.md#run-the-app) uses React, TypeScript, hash routes and Vite. It shares styles, artwork and twelve profile drafts with the design gallery. The app omits the anonymous dose example and uses two local historical SVGs without location access. [content/psychonautwiki.json](../content/psychonautwiki.json) holds dose and duration tables for each substance’s most common route, pinned to PsychonautWiki revisions. [content/tripsit-combos.json](../content/tripsit-combos.json) holds TripSit’s ratings for all 66 pairs, pinned to a commit of TripSit/drugs, with its required notice and licence URL. The app bundles both, so it never contacts either source.
 
 The [worker](../app/sw.ts) saves the static build as one batch with per-file SHA-256 checks. A digest of the inventory identifies the cache. The controlling worker verifies the saved bytes on launch and resume. [Chrome tests](../tests/offline.test.mjs) exercise offline reopen and repair. The manifest and app icons live in `public/`. Serve the build at the origin root.
 
@@ -50,11 +50,11 @@ Keep private correspondence and reviewer contact details outside Git. The curren
 
 ## Substance and combination data
 
-Use [PsychonautWiki](https://psychonautwiki.org/wiki/Main_Page) and [dose.wiki](https://dose.wiki/) as the primary sources for both profiles and combination research. Start with field-by-field curation. Keep source access in editorial work so the installed app can read a complete edition without sending lookups to either site.
+Use [PsychonautWiki](https://psychonautwiki.org/wiki/Main_Page) for dose and duration and [TripSit](https://github.com/TripSit/drugs) for combinations, as [dose.wiki](https://dose.wiki/) does. `scripts/psychonautwiki.mjs` and `scripts/tripsit.mjs` fetch the selected fields; `--pinned` rebuilds from the recorded revisions. Keep source access in editorial work so the installed app can read a complete edition without sending lookups to either site.
 
-1. **Record coverage.** For every substance and priority pair, log both lookups by canonical ID, source, URL, revision or retrieval date, section and outcome (eligible, missing, excluded or unresolved). Record the reason for gaps without copying excluded material. Trace shared upstream references so duplicate claims count once.
-2. **Select fields before intake.** Accept only reviewed selections with documented origin. Exclude full-page imports, mixed snapshots and dose.wiki’s TripSit-derived interactions object. Treat mixed PsychonautWiki interaction sections as unresolved until each claim has independent provenance. Record the source-specific terms under the [rights policy](../CONTENT-LICENSES.md#research-and-reuse-rules). [dose.wiki reuse matrix](https://dose.wiki/docs/license) · [PsychonautWiki example](https://psychonautwiki.org/wiki/MDMA#Dangerous_interactions)
-3. **Normalise and reconcile.** Map aliases to one ID. Keep the original unit, route, formulation, range boundaries and duration phase alongside normalised values. Hold conflicting fields for review. For a pair, require explicit evidence about that combination. If neither wiki yields an eligible claim, record the gap and consult primary clinical or toxicology sources. Never infer a rating from two individual profiles.
+1. **Record provenance.** Store the source URL, revision or commit and retrieval date with every import. Record when a source says its figures come from elsewhere, as PsychonautWiki does for oxycodone.
+2. **Select fields before intake.** Import only the fields the app shows. Exclude full-page imports. Record the source-specific terms under the [rights policy](../CONTENT-LICENSES.md#research-and-reuse-rules), including TripSit’s required notice.
+3. **Normalise and reconcile.** Map aliases to one ID. Keep the original unit, route, formulation, range boundaries and duration phase alongside normalised values. Map guide substances to TripSit categories and show the category when it differs. Fail the import if TripSit’s two directions of a pair disagree on status.
 4. **Publish approved selections.** Require independent corroboration for safety claims. Bind evidence, adaptation terms and review to the revision hash. A source refresh creates a draft and a field diff for re-review. Keep the last approved edition active until its replacement passes validation or it expires. Emit the offline credits and source registry with the edition.
 
 ## Content contract
@@ -73,7 +73,7 @@ type Review = {
 }
 type Source = {
   id: string
-  provider: 'psychonautwiki' | 'dose.wiki' | 'other'
+  provider: 'psychonautwiki' | 'tripsit' | 'dose.wiki' | 'other'
   section: string
   upstreamSourceIds: string[]
   title: string
@@ -100,13 +100,13 @@ type Assessment = {
 }
 ~~~
 
-- **Profiles** contain canonical name, aliases, category, short effects summary, main risk and exactly three harm reduction tips. Render category and effects first, then the route tables, risk, tips and sources. Bind each statement and numeric record to a claim and source IDs.
-- **Dose and duration** records are grouped by formulation and route. Require units and an explicit point, bounded interval or open end. Reject reversed bounds, inconsistent units and missing evidence. Store times in minutes and the reported total independently. Render one pair of semantic tables per route within Substances, with route labels in captions and row headers for categories and phases. Omit unapproved ranges and exclude the anonymous design fixture from exports.
+- **Profiles** contain canonical name, aliases, category, short effects summary, main risk and up to five specific harm reduction tips. Render category and effects first, then the route tables, risk, tips and sources. Bind each statement and numeric record to a claim and source IDs.
+- **Dose and duration** records are grouped by formulation and route. Require units and an explicit point, bounded interval or open end. Reject reversed bounds, inconsistent units and missing evidence. Store times in minutes and the reported total independently. Render one pair of semantic tables for the most common route within Substances, with the route label in the caption and row headers for categories and phases. Omit unapproved ranges and exclude the anonymous design fixture from exports.
 - **Assessments** use two different published IDs sorted lexically and joined with a delimiter forbidden in IDs. Enforce uniqueness, a controlled reviewer-approved vocabulary and null severity for insufficient evidence. A missing key renders a separate no-record state.
 - **Support, help and aftercare** use ordered claims and verified contact records with channel, area, hours and verification date. **Events** reference map hash, usage rights, surveyed controls, service coordinates, fixed or variable status, text directions and validity. Apply the same revision and review envelope to all records.
 - **Approval** binds to the digest of canonical content, referenced sources and assets, excluding signatures themselves. Any edit invalidates sign-off. Require independent editorial and rights checks plus clinical review for safety claims and event review for escalation, services and map. Require real sign-offs in the protected review log. A status string alone cannot authorise release.
 
-Build from an explicit release list. Resolve its entire dependency graph. Fail on unapproved, expired, withdrawn, changed or dangling references, empty claim sources, duplicate aliases, unknown terms or incomplete credits. Follow [intake rules](../CONTENT-LICENSES.md) before files enter the repository. Use field allowlists and negative fixtures for indirect or renamed TripSit inputs. Human review must establish origin even when a scanner finds nothing.
+Build from an explicit release list. Resolve its entire dependency graph. Fail on unapproved, expired, withdrawn, changed or dangling references, empty claim sources, duplicate aliases, unknown terms or incomplete credits. Follow [intake rules](../CONTENT-LICENSES.md) before files enter the repository. Use field allowlists and keep each source’s licence notices with its data.
 
 Emit versioned content, local indexes, credits HTML, attribution JSON and an inventory of URLs, byte sizes and SHA-256 hashes. Include event edition, review dates and release ID. Reject leaked drafts or sample map paths in the final archive. Test every pair in both orders, with missing and insufficient-evidence fixtures.
 

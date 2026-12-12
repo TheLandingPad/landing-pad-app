@@ -1,0 +1,640 @@
+{
+  "provider": "TripSit",
+  "repository": "https://github.com/TripSit/drugs",
+  "commit": "3923477afcc7f5f2b03d28d9e4da0e9340275143",
+  "url": "https://github.com/TripSit/drugs/blob/3923477afcc7f5f2b03d28d9e4da0e9340275143/combos.json",
+  "retrievedAt": "2026-12-12",
+  "licence": {
+    "name": "PolyForm Noncommercial License 1.0.0",
+    "url": "https://polyformproject.org/licenses/noncommercial/1.0.0"
+  },
+  "notices": [
+    "Required Notice: Copyright TripSit (https://tripsit.me)"
+  ],
+  "changes": "Selected the pairs for the substances in this guide. Combined both directions of each pair. Mapped guide names to TripSit categories.",
+  "definitions": {
+    "Dangerous": "These combinations are considered extremely harmful and should always be avoided. Reactions to these drugs taken in combination are highly unpredictable and have a potential to cause death.",
+    "Unsafe": "There is considerable risk of physical harm when taking these combinations, they should be avoided where possible.",
+    "Caution": "These combinations are not usually physically harmful, but may produce undesirable effects, such as physical discomfort or overstimulation. Extreme use may cause physical health issues. Synergistic effects may be unpredictable. Care should be taken when choosing to use this combination.",
+    "Low Risk & Decrease": "Effects are subtractive. The combination is unlikely to cause any adverse or undesirable reaction beyond those that might ordinarily be expected from these drugs.",
+    "Low Risk & No Synergy": "Effects are additive. The combination is unlikely to cause any adverse or undesirable reaction beyond those that might ordinarily be expected from these drugs.",
+    "Low Risk & Synergy": "These drugs work together to cause an effect greater than the sum of its parts, and they aren't likely to cause an adverse or undesirable reaction when used carefully. Additional research should always be done before combining drugs.",
+    "Unknown": "Effects are unknown."
+  },
+  "pairs": {
+    "Alcohol|Cannabis": {
+      "status": "Low Risk & Synergy",
+      "notes": [
+        "In excess, this combination can cause nausea."
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Alcohol|Cocaine": {
+      "status": "Unsafe",
+      "notes": [
+        "Cocaine can decrease some of the intoxicating effects of alcohol, causing some people to drink more than they otherwise would, which leads to greater behavioral and physical health risks. There is also some debate about cocaethylene, a metabolite produced when combining alcohol and cocaine, with some researchers positing that it is more cardiotoxic than cocaine on its own. Use moderation when combining these substances."
+      ],
+      "ratedAs": [],
+      "sources": [
+        {
+          "author": "McCance-Katz, E. F., Kosten, T. R., & Jatlow, P. ",
+          "title": "Concurrent use of cocaine and alcohol is more potent and potentially more toxic than use of either alone—A multiple-dose study.",
+          "url": "https://doi.org/10.1016/S0006-3223(97)00426-5"
+        },
+        {
+          "author": "Pergolizzi, J., Breve, F., Magnusson, P., LeQuang, J. A. K., & Varrassi, G.",
+          "title": "Cocaethylene: When cocaine and alcohol are taken together.  (2022)",
+          "url": "https://doi.org/10.7759/cureus.22498"
+        },
+        {
+          "author": "Shastry, S., Manoochehri, O., Richardson, L. D., & Manini, A. F. ",
+          "title": "Cocaethylene cardiotoxicity in emergency department patients with acute drug overdose.",
+          "url": "https://doi.org/10.1111/acem.14584"
+        },
+        {
+          "author": "Wiener, S. E., Sutijono, D., Moon, C. H., Subramanian, R. A., Calaycay, J., Rushbrook, J. I., & Zehtabchi, S.",
+          "title": "Patients with detectable cocaethylene are more likely to require intensive care unit admission after trauma. ",
+          "url": "https://doi.org/10.1016/j.ajem.2009.06.014"
+        }
+      ]
+    },
+    "Alcohol|DMT": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Alcohol|Dexamphetamine": {
+      "status": "Caution",
+      "notes": [
+        "Drinking on stimulants is risky because the sedative effects of the alcohol are reduced, and these are what the body uses to gauge drunkenness. This typically leads to excessive drinking with greatly reduced inhibitions, high risk of liver damage and increased dehydration. They will also allow you to drink past a point where you might normally pass out, increasing the risk. If you do decide to do this then you should set a limit of how much you will drink each hour and stick to it, bearing in mind that you will feel the alcohol and the stimulant less. Extended release formulations may severely impede sleep, further worsening the hangover."
+      ],
+      "ratedAs": [
+        "Amphetamines"
+      ],
+      "sources": []
+    },
+    "Alcohol|Diazepam (Valium)": {
+      "status": "Dangerous",
+      "notes": [
+        "Ethanol ingestion may potentiate the CNS effects of many benzodiazepines. The two substances potentiate each other strongly and unpredictably, very rapidly leading to unconsciousness. While unconscious, vomit aspiration is a risk if not placed in the recovery position. Blacking out and memory loss is almost certain."
+      ],
+      "ratedAs": [
+        "Benzodiazepines"
+      ],
+      "sources": []
+    },
+    "Alcohol|GHB": {
+      "status": "Dangerous",
+      "notes": [
+        "Even in very low doses this combination rapidly leads to memory loss, severe ataxia and unconsciousness. There is a high risk of vomit aspiration while unconscious."
+      ],
+      "ratedAs": [
+        "GHB/GBL"
+      ],
+      "sources": []
+    },
+    "Alcohol|Ketamine": {
+      "status": "Dangerous",
+      "notes": [
+        "Both substances cause ataxia and bring a very high risk of vomiting and unconsciousness. If the user falls unconscious while under the influence there is a severe risk of vomit aspiration if they are not placed in the recovery position."
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Alcohol|LSD": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Alcohol|MDMA": {
+      "status": "Caution",
+      "notes": [
+        "The combination of MDMA and alcohol may increase strain on the cardiovascular system and lead to increased alcohol consumption. MDMA may also impair one's ability to recognize their level of drunkenness, leading to increased alcohol consumption and poor decision-making. Alcohol may also increase the risk of dehydration and hyperthermia (increased body temperature) when combined with MDMA."
+      ],
+      "ratedAs": [],
+      "sources": [
+        {
+          "author": "Hamida, S. B., Plute, E., Cosquer, B., Kelche, C., Jones, B. C., & Cassel, J.-C. ",
+          "title": "Interactions between ethanol and cocaine, amphetamine, or MDMA in the rat: thermoregulatory and locomotor effects. (2008)",
+          "url": "https://doi.org/10.1007/s00213-007-1007-5"
+        },
+        {
+          "author": "Ramaekers, J. G., & Kuypers, K. P. C.",
+          "title": "Acute Effects of 3,4-Methylenedioxymethamphetamine (MDMA) on Behavioral Measures of Impulsivity: Alone and in Combination with Alcohol. (2006)",
+          "url": "https://doi.org/10.1038/sj.npp.1300894"
+        },
+        {
+          "author": "Hernández-López, C., Farré, M., Roset, P. N., Menoyo, E., Pizarro, N., Ortuño, J., Torrens, M., Camı́, J., & Torre, R. de la.",
+          "title": "3,4-Methylenedioxymethamphetamine (Ecstasy) and Alcohol Interactions in Humans: Psychomotor Performance, Subjective Effects, and Pharmacokinetics. (2002)",
+          "url": "https://doi.org/10.1124/jpet.300.1.236"
+        },
+        {
+          "author": "van Amsterdam, J., Brunt, T. M., Pierce, M., & van den Brink, W.",
+          "title": "Hard Boiled: Alcohol Use as a Risk Factor for MDMA-Induced Hyperthermia: a Systematic Review. (2021)",
+          "url": "https://doi.org/10.1007/s12640-021-00416-z"
+        }
+      ]
+    },
+    "Alcohol|Mushrooms (psilocybin)": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Alcohol|Oxycodone": {
+      "status": "Dangerous",
+      "notes": [
+        "Both substances potentiate the ataxia and sedation caused by the other and can lead to unexpected loss of consciousness at high doses. Place the affected individual in the recovery position to prevent vomit aspiration from excess. Memory blackouts are likely"
+      ],
+      "ratedAs": [
+        "Opioids"
+      ],
+      "sources": []
+    },
+    "Cannabis|Cocaine": {
+      "status": "Caution",
+      "notes": [
+        "Stimulants increase anxiety levels and the risk of thought loops which can lead to negative experiences"
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Cannabis|DMT": {
+      "status": "Caution",
+      "notes": [
+        "Cannabis has an unexpectedly strong and somewhat unpredictable synergy with psychedelics."
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Cannabis|Dexamphetamine": {
+      "status": "Caution",
+      "notes": [
+        "Stimulants increase anxiety levels and the risk of thought loops which can lead to negative experiences"
+      ],
+      "ratedAs": [
+        "Amphetamines"
+      ],
+      "sources": []
+    },
+    "Cannabis|Diazepam (Valium)": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [
+        "Benzodiazepines"
+      ],
+      "sources": []
+    },
+    "Cannabis|GHB": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [
+        "GHB/GBL"
+      ],
+      "sources": []
+    },
+    "Cannabis|Ketamine": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Cannabis|LSD": {
+      "status": "Caution",
+      "notes": [
+        "Cannabis has an unexpectedly strong and somewhat unpredictable synergy with psychedelics."
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Cannabis|MDMA": {
+      "status": "Low Risk & Synergy",
+      "notes": [
+        "Large amounts of cannabis may cause strong and somewhat unpredictable experiences in combination with MDMA. Cannabis should be saved for towards the end of the experience if possible."
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Cannabis|Mushrooms (psilocybin)": {
+      "status": "Caution",
+      "notes": [
+        "Cannabis has an unexpectedly strong and somewhat unpredictable synergy with psychedelics."
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Cannabis|Oxycodone": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [
+        "Opioids"
+      ],
+      "sources": []
+    },
+    "Cocaine|DMT": {
+      "status": "Caution",
+      "notes": [
+        "Stimulants increase anxiety levels and the risk of thought loops which can lead to negative experiences"
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Cocaine|Dexamphetamine": {
+      "status": "Caution",
+      "notes": [
+        "This combination of stimulants will increase strain on the heart. It is not generally worth it as cocaine has a mild blocking effect on dopamine releasers like amphetamine"
+      ],
+      "ratedAs": [
+        "Amphetamines"
+      ],
+      "sources": []
+    },
+    "Cocaine|Diazepam (Valium)": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [
+        "Benzodiazepines"
+      ],
+      "sources": []
+    },
+    "Cocaine|GHB": {
+      "status": "Caution",
+      "notes": [
+        "Stimulants increase respiration rate allowing for a higher dose of sedatives than normal. If the stimulant wears off first the opiate may overcome the individual and cause respiratory arrest. Likewise the ghb/gbl can wear off and leave a dangerous concentration of cocaine behind"
+      ],
+      "ratedAs": [
+        "GHB/GBL"
+      ],
+      "sources": []
+    },
+    "Cocaine|Ketamine": {
+      "status": "Caution",
+      "notes": [
+        "No unexpected interactions, though likely to increase blood pressure but not an issue with sensible doses. Moving around on high doses of this combination may be ill advised due to risk of physical injury."
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Cocaine|LSD": {
+      "status": "Caution",
+      "notes": [
+        "Stimulants increase anxiety levels and the risk of thought loops which can lead to negative experiences"
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Cocaine|MDMA": {
+      "status": "Caution",
+      "notes": [
+        "Cocaine blocks some of the desirable effects of MDMA while increasing the risk of heart attack."
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Cocaine|Mushrooms (psilocybin)": {
+      "status": "Caution",
+      "notes": [
+        "Stimulants increase anxiety levels and the risk of thought loops which can lead to negative experiences"
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Cocaine|Oxycodone": {
+      "status": "Dangerous",
+      "notes": [
+        "Stimulants increase respiration rate allowing for a higher dose of opiates than normal. If the stimulant wears off first then the opiate may overcome the individual and cause respiratory arrest."
+      ],
+      "ratedAs": [
+        "Opioids"
+      ],
+      "sources": []
+    },
+    "DMT|Dexamphetamine": {
+      "status": "Caution",
+      "notes": [
+        "Stimulants increase anxiety levels and the risk of thought loops which can lead to negative experiences"
+      ],
+      "ratedAs": [
+        "Amphetamines"
+      ],
+      "sources": []
+    },
+    "DMT|Diazepam (Valium)": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [
+        "Benzodiazepines"
+      ],
+      "sources": []
+    },
+    "DMT|GHB": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [
+        "GHB/GBL"
+      ],
+      "sources": []
+    },
+    "DMT|Ketamine": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "DMT|LSD": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "DMT|MDMA": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "DMT|Mushrooms (psilocybin)": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "DMT|Oxycodone": {
+      "status": "Low Risk & No Synergy",
+      "notes": [],
+      "ratedAs": [
+        "Opioids"
+      ],
+      "sources": []
+    },
+    "Dexamphetamine|Diazepam (Valium)": {
+      "status": "Low Risk & Decrease",
+      "notes": [
+        "Both can dull each other's effects, so if one wears off before the other it's possible to overdose due to the lack of counteraction"
+      ],
+      "ratedAs": [
+        "Amphetamines",
+        "Benzodiazepines"
+      ],
+      "sources": []
+    },
+    "Dexamphetamine|GHB": {
+      "status": "Caution",
+      "notes": [
+        "Stimulants increase respiration rate allowing for a higher dose of sedatives. If the stimulant wears off first then the opiate may overcome the individual and cause respiratory arrest.",
+        "Stimulants increase respiration rate allowing for a higher dose of sedatives than normal. If the stimulant wears off first the opiate may overcome the individual and cause respiratory arrest."
+      ],
+      "ratedAs": [
+        "Amphetamines",
+        "GHB/GBL"
+      ],
+      "sources": []
+    },
+    "Dexamphetamine|Ketamine": {
+      "status": "Caution",
+      "notes": [
+        "No unexpected interactions, though likely to increase blood pressure but not an issue with sensible doses. Moving around on high doses of this combination may be ill advised due to risk of physical injury."
+      ],
+      "ratedAs": [
+        "Amphetamines"
+      ],
+      "sources": []
+    },
+    "Dexamphetamine|LSD": {
+      "status": "Caution",
+      "notes": [
+        "Stimulants increase anxiety levels and the risk of thought loops which can lead to negative experiences"
+      ],
+      "ratedAs": [
+        "Amphetamines"
+      ],
+      "sources": []
+    },
+    "Dexamphetamine|MDMA": {
+      "status": "Caution",
+      "notes": [
+        "This combination of stimulants will increase strain on the heart, may cause some physical discomfort, and has the chance to cause cardiovascular issues. The anxiogenic and focusing effects of stimulants can increase the chance of unpleasant thought loops and make the experience more uncomfortable, this combination raises these chances. Amphetamines will increase the neurotoxic effects of MDMA, in addition to causing further concerns of hyperthermia due to the inherent nature of the combination. It will also raise one's body temperature, also likely making the combination more neurotoxic."
+      ],
+      "ratedAs": [
+        "Amphetamines"
+      ],
+      "sources": [
+        {
+          "author": "Kelly J. Clemens, Iain S. McGregor, Glenn E. Hunt, Jennifer L. Cornish",
+          "title": "MDMA, methamphetamine and their combination: possible lessons for party drug users from recent preclinical research",
+          "url": "https://doi.org/10.1080/09595230601036945"
+        },
+        {
+          "author": "Kelly J. Clemens, Iain S. McGregor, Glenn E. Hunt, Jennifer L. Cornish",
+          "title": "Repeated weekly exposure to MDMA, methamphetamine or their combination: long-term behavioural and neurochemical effects in rats ",
+          "url": "https://doi.org/10.1016/j.drugalcdep.2006.06.004"
+        },
+        {
+          "author": "P. Leon Brown, Eugene A. Kiyatkin",
+          "title": "Brain hyperthermia induced by MDMA (‘ecstasy’): modulation by environmental conditions",
+          "url": "https://doi.org/10.1111/j.0953-816X.2004.03453.x"
+        }
+      ]
+    },
+    "Dexamphetamine|Mushrooms (psilocybin)": {
+      "status": "Caution",
+      "notes": [
+        "Stimulants increase anxiety levels and the risk of thought loops which can lead to negative experiences"
+      ],
+      "ratedAs": [
+        "Amphetamines"
+      ],
+      "sources": []
+    },
+    "Dexamphetamine|Oxycodone": {
+      "status": "Caution",
+      "notes": [
+        "Stimulants increase respiration rate, which can allow for a higher dose of opiates normal . If the stimulant wears off first then the opiate may overcome the individual and cause respiratory arrest.",
+        "Stimulants increase respiration rate allowing for a higher dose of opiates than normal. If the stimulant wears off first then the opiate may overcome the individual and cause respiratory arrest."
+      ],
+      "ratedAs": [
+        "Amphetamines",
+        "Opioids"
+      ],
+      "sources": []
+    },
+    "Diazepam (Valium)|GHB": {
+      "status": "Dangerous",
+      "notes": [
+        "The two substances potentiate each other strongly and unpredictably, very rapidly leading to unconsciousness. While unconscious, vomit aspiration is a risk if not placed in the recovery position."
+      ],
+      "ratedAs": [
+        "Benzodiazepines",
+        "GHB/GBL"
+      ],
+      "sources": []
+    },
+    "Diazepam (Valium)|Ketamine": {
+      "status": "Caution",
+      "notes": [
+        "Both substances potentiate the ataxia and sedation caused by the other and can lead to unexpected loss of consciousness at high doses. While unconscious, vomit aspiration is a risk if not placed in the recovery position."
+      ],
+      "ratedAs": [
+        "Benzodiazepines"
+      ],
+      "sources": []
+    },
+    "Diazepam (Valium)|LSD": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [
+        "Benzodiazepines"
+      ],
+      "sources": []
+    },
+    "Diazepam (Valium)|MDMA": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [
+        "Benzodiazepines"
+      ],
+      "sources": []
+    },
+    "Diazepam (Valium)|Mushrooms (psilocybin)": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [
+        "Benzodiazepines"
+      ],
+      "sources": []
+    },
+    "Diazepam (Valium)|Oxycodone": {
+      "status": "Dangerous",
+      "notes": [
+        "Central nervous system and/or respiratory-depressant effects may be additively or synergistically present. The two substances potentiate each other strongly and unpredictably, very rapidly leading to unconsciousness. While unconscious, vomit aspiration is a risk if not placed in the recovery position Blackouts/memory loss likely"
+      ],
+      "ratedAs": [
+        "Benzodiazepines",
+        "Opioids"
+      ],
+      "sources": []
+    },
+    "GHB|Ketamine": {
+      "status": "Dangerous",
+      "notes": [
+        "Both substances cause ataxia and bring a risk of vomiting and unconsciousness. If the user falls unconscious while under the influence there is a severe risk of vomit aspiration if they are not placed in the recovery position."
+      ],
+      "ratedAs": [
+        "GHB/GBL"
+      ],
+      "sources": []
+    },
+    "GHB|LSD": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [
+        "GHB/GBL"
+      ],
+      "sources": []
+    },
+    "GHB|MDMA": {
+      "status": "Caution",
+      "notes": [
+        "Large amounts of GHB/GBL may overwhelm the effects of MDMA on the comedown."
+      ],
+      "ratedAs": [
+        "GHB/GBL"
+      ],
+      "sources": []
+    },
+    "GHB|Mushrooms (psilocybin)": {
+      "status": "Low Risk & Decrease",
+      "notes": [],
+      "ratedAs": [
+        "GHB/GBL"
+      ],
+      "sources": []
+    },
+    "GHB|Oxycodone": {
+      "status": "Dangerous",
+      "notes": [
+        "The two substances potentiate each other strongly and unpredictably, very rapidly leading to unconsciousness. While unconscious, vomit aspiration is a risk if not placed in the recovery position"
+      ],
+      "ratedAs": [
+        "GHB/GBL",
+        "Opioids"
+      ],
+      "sources": []
+    },
+    "Ketamine|LSD": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Ketamine|MDMA": {
+      "status": "Low Risk & Synergy",
+      "notes": [
+        "No unexpected interactions, though likely to increase blood pressure but not an issue with sensible doses. Moving around on high doses of  this combination may be ill advised due to risk of physical injury."
+      ],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Ketamine|Mushrooms (psilocybin)": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "Ketamine|Oxycodone": {
+      "status": "Dangerous",
+      "notes": [
+        "Both substances bring a risk of vomiting and unconsciousness. If the user falls unconscious while under the influence there is a severe risk of vomit aspiration if they are not placed in the recovery position."
+      ],
+      "ratedAs": [
+        "Opioids"
+      ],
+      "sources": []
+    },
+    "LSD|MDMA": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "LSD|Mushrooms (psilocybin)": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "LSD|Oxycodone": {
+      "status": "Low Risk & No Synergy",
+      "notes": [],
+      "ratedAs": [
+        "Opioids"
+      ],
+      "sources": []
+    },
+    "MDMA|Mushrooms (psilocybin)": {
+      "status": "Low Risk & Synergy",
+      "notes": [],
+      "ratedAs": [],
+      "sources": []
+    },
+    "MDMA|Oxycodone": {
+      "status": "Low Risk & No Synergy",
+      "notes": [],
+      "ratedAs": [
+        "Opioids"
+      ],
+      "sources": []
+    },
+    "Mushrooms (psilocybin)|Oxycodone": {
+      "status": "Low Risk & No Synergy",
+      "notes": [],
+      "ratedAs": [
+        "Opioids"
+      ],
+      "sources": []
+    }
+  }
+}

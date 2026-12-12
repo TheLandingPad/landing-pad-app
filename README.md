@@ -4,7 +4,7 @@ A free festival companion for people looking for peer support, harm reduction in
 
 **First release.** Visitors will open the public website before the festival and wait for **Ready offline**. The saved guide, search and map will then work without internet. First-time setup without internet is a follow-up.
 
-**Crew build 0.1 · December 2026.** The installable app now covers all five journeys. It includes twelve draft profiles and two historical views of the [Blazing Swan 2026 map](https://blazingswan.com.au/event-map). Current event directions, clinical review and publication approval are pending. No dose ranges or pair assessments are approved.
+**Crew build 0.1 · December 2026.** The installable app now covers all five journeys. It includes twelve draft profiles and two historical views of the [Blazing Swan 2026 map](https://blazingswan.com.au/event-map). Each profile shows PsychonautWiki dose and duration tables for its most common route. Interactions show TripSit’s rating for all 66 pairs. Current event directions, clinical review and publication approval are pending.
 
 [![Home, peer support and wayfinding mockups](design/mockups.png)](design/index.html)
 
@@ -20,7 +20,7 @@ npm run preview
 
 Open the local URL Vite prints. Wait for **Ready offline**, switch the browser offline, then reopen the same URL and switch between both map views. Tap the saved status for installation instructions and **Save again**. The app’s emergency call link opens the phone dialler. Leave it untouched during testing.
 
-Use `npm run dev` for live editing with offline saving disabled. Run `npm test` with Google Chrome installed to rebuild and exercise the saved guide in a fresh browser context. The test checks all five journeys offline, removes and corrupts a cached map, then verifies recovery.
+Use `npm run dev` for live editing with offline saving disabled. Run `node scripts/psychonautwiki.mjs` and `node scripts/tripsit.mjs` to refetch the latest dose figures and combination ratings, or add `--pinned` to rebuild from the recorded revisions. Run `npm test` with Google Chrome installed to rebuild and exercise the saved guide in a fresh browser context. The test checks all five journeys offline, removes and corrupts a cached map, then verifies recovery.
 
 ## Update the crew preview
 
@@ -40,7 +40,7 @@ In **Find Landing Pad**, select **Wider map** to see the [music camps and landma
 
 Choose **Design system** to inspect the type, palette and reusable patterns. The prototype simulates location denial, uses sample content and leaves calls inactive. The crew app shares the artwork and [component styles](design/components.css). It saves both maps offline and never requests your location.
 
-Open **Substances** to see the [example profile](design/substance-profile.png). Use the selector to search by name or alias. Each named draft includes a category, effects, a main risk, three harm reduction tips and research links. Only the anonymous example displays the unverified figures from the design reference.
+Open **Substances** to see the [example profile](design/substance-profile.png). Use the selector to search by name or alias. Each named draft includes a category, effects, a main risk, up to five harm reduction tips and research links. Only the anonymous example displays the unverified figures from the design reference.
 
 ## Project documents
 
@@ -53,10 +53,10 @@ Open **Substances** to see the [example profile](design/substance-profile.png). 
 
 ## Contributing
 
-Start with a specific task from the PRD. For UI changes, include a narrow-screen example and check day and night modes. For substance and combination research start with [PsychonautWiki](https://psychonautwiki.org/wiki/Main_Page) and [dose.wiki](https://dose.wiki/). Provide the claim, source revision, rights and provenance for review. Exclude all TripSit material, including indirect derivatives. Keep real incident details and personal information out of issues and fixtures.
+Start with a specific task from the PRD. For UI changes, include a narrow-screen example and check day and night modes. Dose and duration figures come from [PsychonautWiki](https://psychonautwiki.org/wiki/Main_Page). Combination ratings come from [TripSit](https://github.com/TripSit/drugs), the same data [dose.wiki](https://dose.wiki/) uses. Provide the claim, source revision, rights and provenance for review. Keep real incident details and personal information out of issues and fixtures.
 
 The first field milestone is to reopen the complete guide in flight mode on iPhone and Android, both installed and in the browser.
 
 ## Licence
 
-Original software uses the [MIT licence](LICENSE), selected from the draft’s two options for crew ratification. Editorial material, branding, event assets, fonts and icons have [separate terms](CONTENT-LICENSES.md).
+Original software uses the [MIT licence](LICENSE), selected from the draft’s two options for crew ratification. Editorial material, branding, event assets, fonts, icons and third-party data have [separate terms](CONTENT-LICENSES.md). TripSit’s combination data is licensed for noncommercial use only, so builds that include it are noncommercial.

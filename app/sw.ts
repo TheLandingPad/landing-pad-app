@@ -15,6 +15,14 @@ function hex(hash: ArrayBuffer) {
   return Array.from(new Uint8Array(hash), byte => byte.toString(16).padStart(2, '0')).join('');
 }
 
+// Hosts such as Cloudflare redirect /index.html to /. Browsers refuse a redirected
+// response for a page load, so serve a fresh copy with the same body and headers.
+function unredirected(response: Response) {
+  if (!response.redirected) return response;
+  const { status, statusText, headers } = response;
+  return new Response(response.body, { status, statusText, headers });
+}
+
 async function download() {
   const cache = await caches.open(await edition);
   // addAll commits the batch only once all files have passed integrity checks.
@@ -58,7 +66,7 @@ self.addEventListener('fetch', event => {
 
   event.respondWith((async () => {
     const cache = await caches.open(await edition);
-    return await cache.match(file.url) ?? fetch(file.url, { integrity: file.integrity });
+    return unredirected(await cache.match(file.url) ?? await fetch(file.url, { integrity: file.integrity }));
   })());
 });
 

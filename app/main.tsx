@@ -6,7 +6,7 @@ import {
   Info, LifeBuoy, MapPin, Moon, Sprout, Sun,
 } from 'lucide-react';
 import { Aftercare, Find, Help, Support } from './Guide';
-import { Interactions, Substances } from './Substances';
+import { Interactions, Substances, TripSitCredit } from './Substances';
 import { useOffline } from './offline';
 import lotus from '../design/assets/lotus.svg';
 import fraunces from '../design/fonts/fraunces-OFL.txt?url';
@@ -27,10 +27,10 @@ const destinations = [
 function Home() {
   const navigate = useNavigate();
   return <>
-    <div className="landscape">
-      <img className="lotus" src={lotus} alt="" />
+    <div className="hero">
+      <img src={lotus} alt="" />
       <h1>The Landing Pad</h1>
-      <span className="stars" aria-hidden>✦</span>
+      <p>Psycare at Blazing Swan</p>
     </div>
     <div className="grid">
       {destinations.map(({ path, title, icon: Icon, tint }) =>
@@ -66,8 +66,9 @@ function About({ status, retry }: ReturnType<typeof useOffline>) {
     </details>
     <details>
       <summary>Research and credits</summary>
-      Profile sources appear with each draft. The project’s primary references for future reviewed data are
-      {' '}<a href="https://psychonautwiki.org/wiki/Main_Page">PsychonautWiki</a> and <a href="https://dose.wiki/">dose.wiki</a>.
+      Profile sources appear with each substance. Dose and duration figures come from
+      {' '}<a href="https://psychonautwiki.org/wiki/Main_Page">PsychonautWiki</a> contributors under CC BY 4.0, with route notes under CC BY-SA 4.0.
+      {' '}<TripSitCredit />
       <ul className="sources">
         <li><a href="https://blazingswan.com.au/event-map">Map reference · Blazing Swan 2026</a></li>
         <li><a href={fraunces}>Fraunces · OFL</a></li>

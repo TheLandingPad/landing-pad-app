@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 112" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 32 786 428" fill="none">
   <title>The Landing Pad</title>
-  <g stroke="#5c5f30" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M80 69C60 56 62 31 80 8c18 23 20 48 0 61Zm0-12V33"/>
-    <path id="petal" d="M61 38Q50 29 32 28q4 39 35 41M49 45l11 10"/>
-    <use href="#petal" transform="translate(160) scale(-1 1)"/>
-    <path d="M36 58C-26 84 184 84 124 58M20 66C-8 96 168 96 140 66M9 76Q1 101 92 101m11-1q55-4 48-24"/>
+  <g stroke="#5c5f30" stroke-width="23" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M405 300C334 244 328 132 405 46c77 86 71 198 0 254ZM405 132v108"/>
+    <path id="leaf" d="M322 160Q264 132 202 128c2 96 62 166 152 170M270 196l46 40"/>
+    <use href="#leaf" transform="translate(810) scale(-1 1)"/>
+    <path d="M210 254A268 56 0 0 0 573 336M597 331A268 56 0 0 0 603 254M110 290A330 72 0 0 0 207 380M237 384h0M267 387A330 72 0 0 0 700 290M60 320A380 88 0 0 0 503 442M531 440A380 88 0 0 0 750 320"/>
   </g>
-  <path fill="#d2a113" d="M117 1q0 13 11 13-11 0-11 13 0-13-11-13 11 0 11-13ZM23 9q0 8 7 8-7 0-7 8 0-8-7-8 7 0 7-8Z"/>
 </svg>

@@ -26,15 +26,15 @@ Measure these tasks through observed sessions with consent. Collect task outcome
 
 ## Primary data sources
 
-Use [PsychonautWiki](https://psychonautwiki.org/wiki/Main_Page) and [dose.wiki](https://dose.wiki/) as the two primary references for substance profiles and combination research. Check both for each launch profile and priority pair, documenting coverage and gaps. Track the specific page, revision, field and upstream origin. Verify safety claims independently with clinical, toxicology and Australian harm reduction references before publication.
+Use [PsychonautWiki](https://psychonautwiki.org/wiki/Main_Page) for dose and duration and [TripSit](https://github.com/TripSit/drugs) for combination ratings, as [dose.wiki](https://dose.wiki/) does. Track the specific page, revision, field and upstream origin. Verify safety claims independently with clinical, toxicology and Australian harm reduction references before publication.
 
 | Content | Editorial decision |
 | --- | --- |
-| Substance profiles | Compare aliases, category, effects, risks and route-specific dose and timing data. Match formulation, units and route before comparing values. Refer disagreements to the reviewer and omit unresolved figures. |
-| Combinations | Use eligible pair-specific evidence and trace its citations. Retain the TripSit exclusion. dose.wiki’s combination ratings come from TripSit and some PsychonautWiki interaction sections have mixed origins. Accept only independently traceable material. If both sources lack eligible data, document the gap and use independently checked clinical evidence or leave the pair unassessed. |
+| Substance profiles | Show dose and timing for each substance’s most common route only. Match formulation and units to that route. Refer disagreements to the reviewer. |
+| Combinations | Show TripSit’s rating, its definition, TripSit’s notes and any cited sources. Say when TripSit rates a drug group rather than the named substance. Credit TripSit and show its licence with every rating. |
 | Review and credits | Keep source terms with each field, credit adaptations offline and require sign-off on the exact revision. The prototype’s Australian-source drafts and anonymous example figures require separate evaluation before release. |
 
-See the [rights register](../CONTENT-LICENSES.md#research-and-reuse-rules), [dose.wiki exceptions](https://dose.wiki/docs/license) and [PsychonautWiki interaction notice](https://psychonautwiki.org/wiki/MDMA#Dangerous_interactions).
+See the [rights register](../CONTENT-LICENSES.md#research-and-reuse-rules) and [TripSit’s licence](../content/TRIPSIT-LICENSE.md).
 
 ## Required journeys · P0
 
@@ -69,7 +69,7 @@ Use the same authorised offline edition for camp, Rangers, medical services, wat
 
 Start the research queue with alcohol, cannabis, cocaine, dexamphetamine, DMT, GHB, ketamine, LSD, MDMA, mushrooms (psilocybin), oxycodone and diazepam (Valium). Confirm names, aliases and group boundaries with reviewers. Ship the approved subset. Search names and aliases locally, browse by class and offer a clear empty state.
 
-Selecting a substance updates the profile directly on the Substances page. Lead with its category and a short description of possible effects. Embed the **Dose** and **Duration** tables in the page, followed by the **Main risk**, three practical harm reduction tips, limitations, evidence and review date. Keep risk and tips visible even when numerical information is unavailable. Exclude personalised recommendations and calculators.
+Selecting a substance updates the profile directly on the Substances page. Lead with its category and a short description of possible effects. Embed the **Dose** and **Duration** tables in the page, followed by the **Main risk**, up to five specific harm reduction tips, limitations, evidence and review date. Keep risk and tips visible even when numerical information is unavailable. Exclude personalised recommendations and calculators.
 
 - **Dose** — Display the route of administration next to the heading. List each supported category beside its exact value or range and unit. For multiple routes, repeat the pair of tables with the route beside both headings.
 - **Duration** — Put the reported total in the first row. Show onset, come up, peak, offset and after effects where supported. Label minutes or hours explicitly. Individual phases may overlap. Never derive a total by adding them.
@@ -83,13 +83,12 @@ Choose two distinct entries from the published set. A+B and B+A resolve identica
 
 | State | Required presentation |
 | --- | --- |
-| No published assessment | “No reviewed information for this pair.” Explain that risk remains unknown. Show help. Omit ratings. |
-| Reviewed, evidence insufficient | State the uncertainty, what was reviewed, date and sources. Omit a severity rating. |
-| Reviewed concern | Lead with the main concern. Show severity, evidence confidence, limitations and citations separately. |
+| No rating | “No information for this pair.” Explain that risk remains unknown. Omit ratings. |
+| TripSit rating | Lead with TripSit’s status and its definition, then notes, drug-group mapping, sources and credit. Highlight Dangerous and Unsafe. |
 
-“High concern” and “Caution” are proposals for review. Address individual variation, unknown contents and potency. Avoid reassuring colour codes, permission to combine, treatment advice and extrapolation from similar pairs. Follow the [primary data sources](#primary-data-sources) policy. Reviewers assign severity and confidence independently for each pair.
+For low-risk ratings, add that low risk is not the same as safe. Avoid reassuring colour codes, permission to combine and treatment advice. Follow the [primary data sources](#primary-data-sources) policy.
 
-**Pass when** every selectable pair in both orders shows the correct state, duplicate selection is prevented and a missing record cannot inherit the previous result. For twelve profiles, test all 66 unique pairs. Full research coverage is optional. Publish an initial crew-approved set of assessments before enabling the public explorer.
+**Pass when** every selectable pair in both orders shows the correct state, duplicate selection is prevented and a missing record cannot inherit the previous result. For twelve profiles, test all 66 unique pairs. TripSit currently rates all 66.
 
 ### 5. Aftercare
 

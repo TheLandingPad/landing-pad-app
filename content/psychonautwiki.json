@@ -1,0 +1,1490 @@
+{
+  "provider": "PsychonautWiki",
+  "retrievedAt": "2026-12-12",
+  "terms": "Dose and duration values are PsychonautWiki semantic data (CC BY 4.0). Route notes and qualifiers come from template text (CC BY-SA 4.0).",
+  "credit": "PsychonautWiki contributors",
+  "changes": "Selected dose and duration fields only. Wiki markup removed and ranges reformatted.",
+  "substances": {
+    "Alcohol": {
+      "title": "Alcohol",
+      "page": {
+        "revision": 170265,
+        "timestamp": "2026-07-31T22:29:07Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=170265"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/Alcohol",
+        "revision": 156296,
+        "timestamp": "2023-03-04T09:14:04Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=156296"
+      },
+      "routes": [
+        {
+          "route": "Swallowed",
+          "note": null,
+          "bioavailability": null,
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "10 g · 1 standard drink (WHO AUDIT)",
+              "min": 10,
+              "max": 10,
+              "unit": "g"
+            },
+            {
+              "tier": "Light",
+              "text": "10–20 g · 1–2 standard drinks (WHO AUDIT)",
+              "min": 10,
+              "max": 20,
+              "unit": "g"
+            },
+            {
+              "tier": "Common",
+              "text": "20–30 g · 2–3 standard drinks (WHO AUDIT)",
+              "min": 20,
+              "max": 30,
+              "unit": "g"
+            },
+            {
+              "tier": "Strong",
+              "text": "30–40 g · 3–4 standard drinks (WHO AUDIT)",
+              "min": 30,
+              "max": 40,
+              "unit": "g"
+            },
+            {
+              "tier": "Heavy",
+              "text": "40+ g · 4+ standard drinks (WHO AUDIT)",
+              "min": 40,
+              "max": null,
+              "unit": "g"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "1.5–5 h",
+              "min": 1.5,
+              "max": 5,
+              "unit": "hours",
+              "minutes": [
+                90,
+                300
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "2–5 min",
+              "min": 2,
+              "max": 5,
+              "unit": "minutes",
+              "minutes": [
+                2,
+                5
+              ]
+            },
+            {
+              "phase": "Come up",
+              "text": "15–45 min",
+              "min": 15,
+              "max": 45,
+              "unit": "minutes",
+              "minutes": [
+                15,
+                45
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "30–90 min",
+              "min": 30,
+              "max": 90,
+              "unit": "minutes",
+              "minutes": [
+                30,
+                90
+              ]
+            },
+            {
+              "phase": "Offset",
+              "text": "45–120 min",
+              "min": 45,
+              "max": 120,
+              "unit": "minutes",
+              "minutes": [
+                45,
+                120
+              ]
+            },
+            {
+              "phase": "After effects",
+              "text": "6–48 h",
+              "min": 6,
+              "max": 48,
+              "unit": "hours",
+              "minutes": [
+                360,
+                2880
+              ]
+            }
+          ],
+          "sourceRoute": "Oral"
+        }
+      ]
+    },
+    "Cannabis": {
+      "title": "Cannabis",
+      "page": {
+        "revision": 168491,
+        "timestamp": "2025-08-08T14:53:34Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=168491"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/Cannabis",
+        "revision": 164380,
+        "timestamp": "2024-10-08T07:12:36Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=164380"
+      },
+      "routes": [
+        {
+          "route": "Smoked",
+          "note": "Depends on potency, tolerance and route of administration.",
+          "bioavailability": null,
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "0.4 mg THC",
+              "min": 0.4,
+              "max": 0.4,
+              "unit": "mg"
+            },
+            {
+              "tier": "Light",
+              "text": "0.4–2 mg THC",
+              "min": 0.4,
+              "max": 2,
+              "unit": "mg"
+            },
+            {
+              "tier": "Common",
+              "text": "2–4 mg THC",
+              "min": 2,
+              "max": 4,
+              "unit": "mg"
+            },
+            {
+              "tier": "Strong",
+              "text": "4–10 mg THC",
+              "min": 4,
+              "max": 10,
+              "unit": "mg"
+            },
+            {
+              "tier": "Heavy",
+              "text": "10+ mg THC",
+              "min": 10,
+              "max": null,
+              "unit": "mg"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "2.5–5 h",
+              "min": 2.5,
+              "max": 5,
+              "unit": "hours",
+              "minutes": [
+                150,
+                300
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "0.1–10 min",
+              "min": 0.1,
+              "max": 10,
+              "unit": "minutes",
+              "minutes": [
+                0.1,
+                10
+              ]
+            },
+            {
+              "phase": "Come up",
+              "text": "5–10 min",
+              "min": 5,
+              "max": 10,
+              "unit": "minutes",
+              "minutes": [
+                5,
+                10
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "15–45 min",
+              "min": 15,
+              "max": 45,
+              "unit": "minutes",
+              "minutes": [
+                15,
+                45
+              ]
+            },
+            {
+              "phase": "Offset",
+              "text": "3–4 h",
+              "min": 3,
+              "max": 4,
+              "unit": "hours",
+              "minutes": [
+                180,
+                240
+              ]
+            },
+            {
+              "phase": "After effects",
+              "text": "45–180 min",
+              "min": 45,
+              "max": 180,
+              "unit": "minutes",
+              "minutes": [
+                45,
+                180
+              ]
+            }
+          ],
+          "sourceRoute": "Smoked"
+        }
+      ]
+    },
+    "Cocaine": {
+      "title": "Cocaine",
+      "page": {
+        "revision": 170325,
+        "timestamp": "2026-10-14T02:18:37Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=170325"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/Cocaine",
+        "revision": 167619,
+        "timestamp": "2025-06-25T18:36:27Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=167619"
+      },
+      "routes": [
+        {
+          "route": "Snorted",
+          "note": "Peak effects of insufflation are nearly always reach after the 7–9 minute mark, before initial rush subsides into usually and a still pleasant or tolerable state for another 10 minutes approximately",
+          "bioavailability": "60–80%",
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "5 mg",
+              "min": 5,
+              "max": 5,
+              "unit": "mg"
+            },
+            {
+              "tier": "Light",
+              "text": "10–30 mg",
+              "min": 10,
+              "max": 30,
+              "unit": "mg"
+            },
+            {
+              "tier": "Common",
+              "text": "30–60 mg",
+              "min": 30,
+              "max": 60,
+              "unit": "mg"
+            },
+            {
+              "tier": "Strong",
+              "text": "60–90 mg",
+              "min": 60,
+              "max": 90,
+              "unit": "mg"
+            },
+            {
+              "tier": "Heavy",
+              "text": "90+ mg",
+              "min": 90,
+              "max": null,
+              "unit": "mg"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "10–90 min",
+              "min": 10,
+              "max": 90,
+              "unit": "minutes",
+              "minutes": [
+                10,
+                90
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "3–10 min",
+              "min": 3,
+              "max": 10,
+              "unit": "minutes",
+              "minutes": [
+                3,
+                10
+              ]
+            },
+            {
+              "phase": "Come up",
+              "text": "5–12 min",
+              "min": 5,
+              "max": 12,
+              "unit": "minutes",
+              "minutes": [
+                5,
+                12
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "7.5–16 min",
+              "min": 7.5,
+              "max": 16,
+              "unit": "minutes",
+              "minutes": [
+                7.5,
+                16
+              ]
+            },
+            {
+              "phase": "Offset",
+              "text": "10–25 min",
+              "min": 10,
+              "max": 25,
+              "unit": "minutes",
+              "minutes": [
+                10,
+                25
+              ]
+            }
+          ],
+          "sourceRoute": "Insufflated"
+        }
+      ]
+    },
+    "Dexamphetamine": {
+      "title": "Dextroamphetamine",
+      "page": {
+        "revision": 166900,
+        "timestamp": "2025-05-02T23:35:27Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=166900"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/Dextroamphetamine",
+        "revision": 162366,
+        "timestamp": "2024-06-13T00:48:36Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=162366"
+      },
+      "routes": [
+        {
+          "route": "Swallowed",
+          "note": null,
+          "bioavailability": "20–25–75%+",
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "3.75 mg",
+              "min": 3.75,
+              "max": 3.75,
+              "unit": "mg"
+            },
+            {
+              "tier": "Light",
+              "text": "3.75–10 mg",
+              "min": 3.75,
+              "max": 10,
+              "unit": "mg"
+            },
+            {
+              "tier": "Common",
+              "text": "10–16 mg",
+              "min": 10,
+              "max": 16,
+              "unit": "mg"
+            },
+            {
+              "tier": "Strong",
+              "text": "16–30 mg",
+              "min": 16,
+              "max": 30,
+              "unit": "mg"
+            },
+            {
+              "tier": "Heavy",
+              "text": "30+ mg",
+              "min": 30,
+              "max": null,
+              "unit": "mg"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "6–8 h",
+              "min": 6,
+              "max": 8,
+              "unit": "hours",
+              "minutes": [
+                360,
+                480
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "15–30 min",
+              "min": 15,
+              "max": 30,
+              "unit": "minutes",
+              "minutes": [
+                15,
+                30
+              ]
+            },
+            {
+              "phase": "Come up",
+              "text": "30–60 min",
+              "min": 30,
+              "max": 60,
+              "unit": "minutes",
+              "minutes": [
+                30,
+                60
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "2.5–4 h",
+              "min": 2.5,
+              "max": 4,
+              "unit": "hours",
+              "minutes": [
+                150,
+                240
+              ]
+            },
+            {
+              "phase": "Offset",
+              "text": "2–3 h",
+              "min": 2,
+              "max": 3,
+              "unit": "hours",
+              "minutes": [
+                120,
+                180
+              ]
+            },
+            {
+              "phase": "After effects",
+              "text": "3–6 h",
+              "min": 3,
+              "max": 6,
+              "unit": "hours",
+              "minutes": [
+                180,
+                360
+              ]
+            }
+          ],
+          "sourceRoute": "Oral"
+        }
+      ]
+    },
+    "Diazepam (Valium)": {
+      "title": "Diazepam",
+      "page": {
+        "revision": 168156,
+        "timestamp": "2025-07-11T14:47:10Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=168156"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/Diazepam",
+        "revision": 166627,
+        "timestamp": "2025-04-10T01:18:36Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=166627"
+      },
+      "routes": [
+        {
+          "route": "Swallowed",
+          "note": null,
+          "bioavailability": null,
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "1 mg",
+              "min": 1,
+              "max": 1,
+              "unit": "mg"
+            },
+            {
+              "tier": "Light",
+              "text": "2.5–5 mg",
+              "min": 2.5,
+              "max": 5,
+              "unit": "mg"
+            },
+            {
+              "tier": "Common",
+              "text": "5–15 mg",
+              "min": 5,
+              "max": 15,
+              "unit": "mg"
+            },
+            {
+              "tier": "Strong",
+              "text": "15–30 mg",
+              "min": 15,
+              "max": 30,
+              "unit": "mg"
+            },
+            {
+              "tier": "Heavy",
+              "text": "30+ mg",
+              "min": 30,
+              "max": null,
+              "unit": "mg"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "4–8 h",
+              "min": 4,
+              "max": 8,
+              "unit": "hours",
+              "minutes": [
+                240,
+                480
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "20–40 min",
+              "min": 20,
+              "max": 40,
+              "unit": "minutes",
+              "minutes": [
+                20,
+                40
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "60–90 min",
+              "min": 60,
+              "max": 90,
+              "unit": "minutes",
+              "minutes": [
+                60,
+                90
+              ]
+            },
+            {
+              "phase": "After effects",
+              "text": "12–36 h",
+              "min": 12,
+              "max": 36,
+              "unit": "hours",
+              "minutes": [
+                720,
+                2160
+              ]
+            }
+          ],
+          "sourceRoute": "Oral"
+        }
+      ]
+    },
+    "DMT": {
+      "title": "DMT",
+      "page": {
+        "revision": 170027,
+        "timestamp": "2026-02-04T12:54:39Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=170027"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/DMT",
+        "revision": 162408,
+        "timestamp": "2024-06-15T16:25:59Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=162408"
+      },
+      "routes": [
+        {
+          "route": "Smoked",
+          "note": null,
+          "bioavailability": null,
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "2 mg",
+              "min": 2,
+              "max": 2,
+              "unit": "mg"
+            },
+            {
+              "tier": "Light",
+              "text": "10–20 mg",
+              "min": 10,
+              "max": 20,
+              "unit": "mg"
+            },
+            {
+              "tier": "Common",
+              "text": "20–40 mg",
+              "min": 20,
+              "max": 40,
+              "unit": "mg"
+            },
+            {
+              "tier": "Strong",
+              "text": "40–60 mg",
+              "min": 40,
+              "max": 60,
+              "unit": "mg"
+            },
+            {
+              "tier": "Heavy",
+              "text": "60+ mg",
+              "min": 60,
+              "max": null,
+              "unit": "mg"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "5–20 min",
+              "min": 5,
+              "max": 20,
+              "unit": "minutes",
+              "minutes": [
+                5,
+                20
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "20–40 s",
+              "min": 20,
+              "max": 40,
+              "unit": "seconds",
+              "minutes": [
+                0.3333333333333333,
+                0.6666666666666666
+              ]
+            },
+            {
+              "phase": "Come up",
+              "text": "1–3 min",
+              "min": 1,
+              "max": 3,
+              "unit": "minutes",
+              "minutes": [
+                1,
+                3
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "2–8 min",
+              "min": 2,
+              "max": 8,
+              "unit": "minutes",
+              "minutes": [
+                2,
+                8
+              ]
+            },
+            {
+              "phase": "Offset",
+              "text": "1–6 min",
+              "min": 1,
+              "max": 6,
+              "unit": "minutes",
+              "minutes": [
+                1,
+                6
+              ]
+            },
+            {
+              "phase": "After effects",
+              "text": "10–60 min",
+              "min": 10,
+              "max": 60,
+              "unit": "minutes",
+              "minutes": [
+                10,
+                60
+              ]
+            }
+          ],
+          "sourceRoute": "Smoked"
+        }
+      ]
+    },
+    "GHB": {
+      "title": "GHB",
+      "page": {
+        "revision": 170341,
+        "timestamp": "2026-10-16T00:24:00Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=170341"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/GHB",
+        "revision": 165689,
+        "timestamp": "2025-02-02T23:25:12Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=165689"
+      },
+      "routes": [
+        {
+          "route": "Swallowed",
+          "note": "With GHB, it is important to increase the dosage in small increments and work your way up slowly. Users should dilute the GHB heavily in liquid and not drink the entire dose all at once. A dose of 4 g or higher can result in convulsions, unconsciousness and vomiting while 10+ g can be fatal. Combining GHB with other depressants is extremely dangerous.",
+          "bioavailability": null,
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "0.5 g",
+              "min": 0.5,
+              "max": 0.5,
+              "unit": "g"
+            },
+            {
+              "tier": "Light",
+              "text": "0.5–1 g",
+              "min": 0.5,
+              "max": 1,
+              "unit": "g"
+            },
+            {
+              "tier": "Common",
+              "text": "1–2.5 g",
+              "min": 1,
+              "max": 2.5,
+              "unit": "g"
+            },
+            {
+              "tier": "Strong",
+              "text": "2.5–4 g",
+              "min": 2.5,
+              "max": 4,
+              "unit": "g"
+            },
+            {
+              "tier": "Heavy",
+              "text": "4+ g · Warning: Risk of death above 10 g",
+              "min": 4,
+              "max": null,
+              "unit": "g"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "1.5–2.5 h",
+              "min": 1.5,
+              "max": 2.5,
+              "unit": "hours",
+              "minutes": [
+                90,
+                150
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "5–30 min",
+              "min": 5,
+              "max": 30,
+              "unit": "minutes",
+              "minutes": [
+                5,
+                30
+              ]
+            },
+            {
+              "phase": "Come up",
+              "text": "10–20 min",
+              "min": 10,
+              "max": 20,
+              "unit": "minutes",
+              "minutes": [
+                10,
+                20
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "45–90 min",
+              "min": 45,
+              "max": 90,
+              "unit": "minutes",
+              "minutes": [
+                45,
+                90
+              ]
+            },
+            {
+              "phase": "Offset",
+              "text": "15–30 min",
+              "min": 15,
+              "max": 30,
+              "unit": "minutes",
+              "minutes": [
+                15,
+                30
+              ]
+            },
+            {
+              "phase": "After effects",
+              "text": "2–4 h",
+              "min": 2,
+              "max": 4,
+              "unit": "hours",
+              "minutes": [
+                120,
+                240
+              ]
+            }
+          ],
+          "sourceRoute": "Oral"
+        }
+      ]
+    },
+    "Ketamine": {
+      "title": "Ketamine",
+      "page": {
+        "revision": 170276,
+        "timestamp": "2026-08-19T00:09:53Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=170276"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/Ketamine",
+        "revision": 160085,
+        "timestamp": "2024-04-14T12:15:33Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=160085"
+      },
+      "routes": [
+        {
+          "route": "Snorted",
+          "note": null,
+          "bioavailability": "45%",
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "5 mg",
+              "min": 5,
+              "max": 5,
+              "unit": "mg"
+            },
+            {
+              "tier": "Light",
+              "text": "10–30 mg",
+              "min": 10,
+              "max": 30,
+              "unit": "mg"
+            },
+            {
+              "tier": "Common",
+              "text": "30–75 mg",
+              "min": 30,
+              "max": 75,
+              "unit": "mg"
+            },
+            {
+              "tier": "Strong",
+              "text": "75–150 mg",
+              "min": 75,
+              "max": 150,
+              "unit": "mg"
+            },
+            {
+              "tier": "Heavy",
+              "text": "150+ mg",
+              "min": 150,
+              "max": null,
+              "unit": "mg"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "1–2 h",
+              "min": 1,
+              "max": 2,
+              "unit": "hours",
+              "minutes": [
+                60,
+                120
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "1–3 min",
+              "min": 1,
+              "max": 3,
+              "unit": "minutes",
+              "minutes": [
+                1,
+                3
+              ]
+            },
+            {
+              "phase": "Come up",
+              "text": "5–15 min",
+              "min": 5,
+              "max": 15,
+              "unit": "minutes",
+              "minutes": [
+                5,
+                15
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "15–45 min",
+              "min": 15,
+              "max": 45,
+              "unit": "minutes",
+              "minutes": [
+                15,
+                45
+              ]
+            },
+            {
+              "phase": "Offset",
+              "text": "30–60 min",
+              "min": 30,
+              "max": 60,
+              "unit": "minutes",
+              "minutes": [
+                30,
+                60
+              ]
+            },
+            {
+              "phase": "After effects",
+              "text": "2–12 h",
+              "min": 2,
+              "max": 12,
+              "unit": "hours",
+              "minutes": [
+                120,
+                720
+              ]
+            }
+          ],
+          "sourceRoute": "Insufflated"
+        }
+      ]
+    },
+    "LSD": {
+      "title": "LSD",
+      "page": {
+        "revision": 169966,
+        "timestamp": "2025-12-11T08:07:17Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=169966"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/LSD",
+        "revision": 170000,
+        "timestamp": "2026-01-08T05:04:59Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=170000"
+      },
+      "routes": [
+        {
+          "route": "Under the tongue",
+          "note": null,
+          "bioavailability": "80%",
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "15 µg",
+              "min": 15,
+              "max": 15,
+              "unit": "µg"
+            },
+            {
+              "tier": "Light",
+              "text": "15–75 µg",
+              "min": 15,
+              "max": 75,
+              "unit": "µg"
+            },
+            {
+              "tier": "Common",
+              "text": "75–150 µg",
+              "min": 75,
+              "max": 150,
+              "unit": "µg"
+            },
+            {
+              "tier": "Strong",
+              "text": "150–300 µg",
+              "min": 150,
+              "max": 300,
+              "unit": "µg"
+            },
+            {
+              "tier": "Heavy",
+              "text": "300+ µg",
+              "min": 300,
+              "max": null,
+              "unit": "µg"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "8–12 h",
+              "min": 8,
+              "max": 12,
+              "unit": "hours",
+              "minutes": [
+                480,
+                720
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "15–30 min",
+              "min": 15,
+              "max": 30,
+              "unit": "minutes",
+              "minutes": [
+                15,
+                30
+              ]
+            },
+            {
+              "phase": "Come up",
+              "text": "45–90 min",
+              "min": 45,
+              "max": 90,
+              "unit": "minutes",
+              "minutes": [
+                45,
+                90
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "3–5 h",
+              "min": 3,
+              "max": 5,
+              "unit": "hours",
+              "minutes": [
+                180,
+                300
+              ]
+            },
+            {
+              "phase": "Offset",
+              "text": "3–5 h",
+              "min": 3,
+              "max": 5,
+              "unit": "hours",
+              "minutes": [
+                180,
+                300
+              ]
+            },
+            {
+              "phase": "After effects",
+              "text": "12–48 h",
+              "min": 12,
+              "max": 48,
+              "unit": "hours",
+              "minutes": [
+                720,
+                2880
+              ]
+            }
+          ],
+          "sourceRoute": "Sublingual"
+        }
+      ]
+    },
+    "MDMA": {
+      "title": "MDMA",
+      "page": {
+        "revision": 165039,
+        "timestamp": "2024-12-09T21:41:18Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=165039"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/MDMA",
+        "revision": 170235,
+        "timestamp": "2026-07-15T05:39:54Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=170235"
+      },
+      "routes": [
+        {
+          "route": "Swallowed",
+          "note": null,
+          "bioavailability": "37–68%",
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "20 mg",
+              "min": 20,
+              "max": 20,
+              "unit": "mg"
+            },
+            {
+              "tier": "Light",
+              "text": "20–80 mg",
+              "min": 20,
+              "max": 80,
+              "unit": "mg"
+            },
+            {
+              "tier": "Common",
+              "text": "80–120 mg",
+              "min": 80,
+              "max": 120,
+              "unit": "mg"
+            },
+            {
+              "tier": "Strong",
+              "text": "120–150 mg",
+              "min": 120,
+              "max": 150,
+              "unit": "mg"
+            },
+            {
+              "tier": "Heavy",
+              "text": "150+ mg",
+              "min": 150,
+              "max": null,
+              "unit": "mg"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "3–6 h",
+              "min": 3,
+              "max": 6,
+              "unit": "hours",
+              "minutes": [
+                180,
+                360
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "30–45 min",
+              "min": 30,
+              "max": 45,
+              "unit": "minutes",
+              "minutes": [
+                30,
+                45
+              ]
+            },
+            {
+              "phase": "Come up",
+              "text": "15–30 min",
+              "min": 15,
+              "max": 30,
+              "unit": "minutes",
+              "minutes": [
+                15,
+                30
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "1.5–2.5 h",
+              "min": 1.5,
+              "max": 2.5,
+              "unit": "hours",
+              "minutes": [
+                90,
+                150
+              ]
+            },
+            {
+              "phase": "Offset",
+              "text": "1–1.5 h",
+              "min": 1,
+              "max": 1.5,
+              "unit": "hours",
+              "minutes": [
+                60,
+                90
+              ]
+            },
+            {
+              "phase": "After effects",
+              "text": "12–48 h",
+              "min": 12,
+              "max": 48,
+              "unit": "hours",
+              "minutes": [
+                720,
+                2880
+              ]
+            }
+          ],
+          "sourceRoute": "Oral"
+        }
+      ]
+    },
+    "Mushrooms (psilocybin)": {
+      "title": "Psilocybin mushrooms",
+      "page": {
+        "revision": 169882,
+        "timestamp": "2025-11-29T09:40:47Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=169882"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/Psilocybin mushrooms",
+        "revision": 157405,
+        "timestamp": "2023-08-05T11:07:24Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=157405"
+      },
+      "routes": [
+        {
+          "route": "Swallowed",
+          "note": "The dosage below assumes that one is using dried psilocybin mushrooms of the Psilocybe cubensis variety. If you are using fresh mushrooms, it is generally advised to multiply weight by ten.",
+          "bioavailability": null,
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "2.5 mg Psilocybin",
+              "min": 2.5,
+              "max": 2.5,
+              "unit": "mg"
+            },
+            {
+              "tier": "Light",
+              "text": "2.5–10 mg Psilocybin",
+              "min": 2.5,
+              "max": 10,
+              "unit": "mg"
+            },
+            {
+              "tier": "Common",
+              "text": "10–25 mg Psilocybin",
+              "min": 10,
+              "max": 25,
+              "unit": "mg"
+            },
+            {
+              "tier": "Strong",
+              "text": "25–50 mg Psilocybin",
+              "min": 25,
+              "max": 50,
+              "unit": "mg"
+            },
+            {
+              "tier": "Heavy",
+              "text": "50+ mg Psilocybin",
+              "min": 50,
+              "max": null,
+              "unit": "mg"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "6–8 h",
+              "min": 6,
+              "max": 8,
+              "unit": "hours",
+              "minutes": [
+                360,
+                480
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "20–45 min",
+              "min": 20,
+              "max": 45,
+              "unit": "minutes",
+              "minutes": [
+                20,
+                45
+              ]
+            },
+            {
+              "phase": "Come up",
+              "text": "1–1.5 h",
+              "min": 1,
+              "max": 1.5,
+              "unit": "hours",
+              "minutes": [
+                60,
+                90
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "2–2.5 h",
+              "min": 2,
+              "max": 2.5,
+              "unit": "hours",
+              "minutes": [
+                120,
+                150
+              ]
+            },
+            {
+              "phase": "Offset",
+              "text": "2.5–3.5 h",
+              "min": 2.5,
+              "max": 3.5,
+              "unit": "hours",
+              "minutes": [
+                150,
+                210
+              ]
+            },
+            {
+              "phase": "After effects",
+              "text": "4–24 h",
+              "min": 4,
+              "max": 24,
+              "unit": "hours",
+              "minutes": [
+                240,
+                1440
+              ]
+            }
+          ],
+          "sourceRoute": "Oral"
+        }
+      ]
+    },
+    "Oxycodone": {
+      "title": "Oxycodone",
+      "page": {
+        "revision": 168767,
+        "timestamp": "2025-09-10T18:08:31Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=168767"
+      },
+      "template": {
+        "title": "Template:SubstanceBox/Oxycodone",
+        "revision": 169898,
+        "timestamp": "2025-12-02T09:49:11Z",
+        "url": "https://psychonautwiki.org/w/index.php?oldid=169898"
+      },
+      "routes": [
+        {
+          "route": "Swallowed",
+          "upstream": "TripSit",
+          "note": "WARNING: Always start with lower doses due to differences between individual body weight, tolerance, metabolism, and personal sensitivity. DISCLAIMER: PW's dosage information is gathered from users and resources for educational purposes only. It is not a recommendation.",
+          "bioavailability": "60–70%",
+          "dose": [
+            {
+              "tier": "Threshold",
+              "text": "1 mg",
+              "min": 1,
+              "max": 1,
+              "unit": "mg"
+            },
+            {
+              "tier": "Light",
+              "text": "2.5–10 mg",
+              "min": 2.5,
+              "max": 10,
+              "unit": "mg"
+            },
+            {
+              "tier": "Common",
+              "text": "10–25 mg",
+              "min": 10,
+              "max": 25,
+              "unit": "mg"
+            },
+            {
+              "tier": "Strong",
+              "text": "25–40 mg",
+              "min": 25,
+              "max": 40,
+              "unit": "mg"
+            },
+            {
+              "tier": "Heavy",
+              "text": "40+ mg",
+              "min": 40,
+              "max": null,
+              "unit": "mg"
+            }
+          ],
+          "duration": [
+            {
+              "phase": "Total",
+              "text": "4–8 h",
+              "min": 4,
+              "max": 8,
+              "unit": "hours",
+              "minutes": [
+                240,
+                480
+              ]
+            },
+            {
+              "phase": "Onset",
+              "text": "10–30 min",
+              "min": 10,
+              "max": 30,
+              "unit": "minutes",
+              "minutes": [
+                10,
+                30
+              ]
+            },
+            {
+              "phase": "Come up",
+              "text": "60–120 min",
+              "min": 60,
+              "max": 120,
+              "unit": "minutes",
+              "minutes": [
+                60,
+                120
+              ]
+            },
+            {
+              "phase": "Peak",
+              "text": "1–2 h",
+              "min": 1,
+              "max": 2,
+              "unit": "hours",
+              "minutes": [
+                60,
+                120
+              ]
+            },
+            {
+              "phase": "Offset",
+              "text": "0–2 h",
+              "min": 0,
+              "max": 2,
+              "unit": "hours",
+              "minutes": [
+                0,
+                120
+              ]
+            }
+          ],
+          "sourceRoute": "Oral"
+        }
+      ]
+    }
+  }
+}

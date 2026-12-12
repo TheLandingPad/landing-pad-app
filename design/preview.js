@@ -20,8 +20,7 @@ function home() {
     <button class="tile ${tint}" data-go="${id}">
       ${icon(symbol)}${icon('arrow-right')}<span>${label}</span>
     </button>`);
-  return `<div class="landscape">${logo}<h2>The Landing Pad</h2>
-      <span class="stars" aria-hidden="true">✦</span></div>
+  return `<div class="hero">${logo}<h2>The Landing Pad</h2><p>Psycare at Blazing Swan</p></div>
     <div class="grid">${tiles.join('')}</div>
     <button class="link centre" data-go="about">${icon('info')} About this guide</button>`;
 }
@@ -154,14 +153,14 @@ function profile(name) {
   if (data.factSheet) {
     sources.unshift([`Alcohol and Drug Foundation · ${name}`, `https://adf.org.au/drug-facts/${data.factSheet}/`]);
   }
-  return `<p class="example-note">${example ? 'Design example only · Unverified figures' : 'Draft · Awaiting clinical review'}</p>
+  return `${example ? '<p class="example-note">Design example only · Unverified figures</p>' : ''}
     <p class="category"><strong>Category</strong> ${data.category}</p>
     <p><strong>Effects</strong> ${data.effects}</p>
     ${example ? routeTables(exampleRoutes) : `<h3 class="subhead">Dose &amp; duration</h3>
       <p>There are no reviewed ranges for this substance yet.</p>`}
     <h3 class="subhead">Main risk</h3>
     <p>${data.risk}</p>
-    <h3 class="subhead">3 harm reduction tips</h3>
+    <h3 class="subhead">Harm reduction tips</h3>
     <ol class="advice">${data.tips.map(text => `<li>${text}</li>`).join('')}</ol>
     <details><summary>Sources · Opens online</summary>
       <ul class="sources">${sources.map(([title, url]) =>

@@ -6,7 +6,17 @@ import { chromium } from 'playwright-core';
 import { preview } from 'vite';
 
 test('crew guide survives offline reopening and detects missing or damaged maps', async t => {
-  const server = await preview({ preview: { host: '127.0.0.1', port: 0, open: false } });
+  // Cloudflare static assets redirect /index.html to /, so the preview does the same.
+  const cloudflare = {
+    name: 'cloudflare-html-handling',
+    configurePreviewServer(server) {
+      server.middlewares.use((request, response, next) => {
+        if (request.url !== '/index.html') return next();
+        response.writeHead(307, { Location: '/' }).end();
+      });
+    },
+  };
+  const server = await preview({ plugins: [cloudflare], preview: { host: '127.0.0.1', port: 0, open: false } });
   t.after(() => server.close());
   const url = server.resolvedUrls.local[0];
   const browser = await chromium.launch({ channel: 'chrome' });
@@ -46,13 +56,22 @@ test('crew guide survives offline reopening and detects missing or damaged maps'
   await click('Substances');
   await page.getByRole('searchbox').fill('valium');
   await click('Diazepam (Valium)');
-  assert.equal(await page.locator('.advice li').count(), 3);
-  assert.equal(await page.locator('table').count(), 0);
+  assert.equal(await page.locator('.advice li').count(), 5);
+  assert.deepEqual(await page.locator('table caption').allTextContents(), ['DoseRoute · Swallowed', 'Duration']);
+  assert.equal(await page.locator('table').first().locator('tr').count(), 5);
+  await page.locator('.picker summary').click();
+  await page.getByRole('searchbox').fill('cannabis');
+  await click('Cannabis');
+  assert.deepEqual(await page.locator('table caption').allTextContents(), ['DoseRoute · Smoked', 'Duration']);
   await click('Home');
   await click('Interactions');
   await page.getByLabel('First substance').selectOption('Alcohol');
+  await page.getByLabel('Second substance').selectOption('GHB');
+  await page.locator('.notice.serious h2', { hasText: 'Dangerous' }).waitFor();
+  await page.getByText('Required Notice: Copyright TripSit (https://tripsit.me)', { exact: false }).waitFor();
   await page.getByLabel('Second substance').selectOption('LSD');
-  await page.getByText('No reviewed information for this pair').waitFor();
+  await page.getByRole('heading', { name: 'Low Risk & Decrease' }).waitFor();
+  await page.getByText('Low risk is not the same as safe', { exact: false }).waitFor();
   await click('Home');
   await click('Aftercare');
   await page.getByText('When to reach out').waitFor();

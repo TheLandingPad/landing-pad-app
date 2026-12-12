@@ -45,7 +45,7 @@ h2:focus { outline: none; }
   stroke-linejoin: round;
   flex-shrink: 0;
 }
-[data-theme="night"] :is(.signature, .bar, .landscape, .brand-panel) img { filter: brightness(2.25); }
+[data-theme="night"] :is(.signature, .bar, .hero, .brand-panel) img { filter: brightness(2.25); }
 .scroll { overflow: auto; scrollbar-width: thin; flex: 1; overflow-wrap: anywhere; }
 .dock { padding: 12px var(--gutter) 18px; border-top: 1px solid var(--line); }
 .help, .primary {
@@ -60,24 +60,21 @@ h2:focus { outline: none; }
   padding: 10px 14px;
 }
 .primary { margin-top: 18px; background: var(--brand); color: var(--on-brand); }
-.landscape, .brand-panel {
+.brand-panel {
   position: relative;
   text-align: center;
   background: url("assets/hills.svg") center bottom / 100% 68px no-repeat, var(--paper);
   padding: 22px 0 64px;
 }
-.landscape .lotus { width: 28%; }
-.landscape :is(h1, h2) { font-size: clamp(1.8rem, 9.3cqw, 2.3rem); }
-.stars {
-  position: absolute;
-  top: 25%;
-  left: 17%;
-  color: var(--ochre);
-  font-size: 1.6rem;
-  line-height: 1;
-  text-shadow: 56cqw -18px var(--gold);
+/* Home hero: large lotus, name and event over a strip of gold, ochre and citron waves. */
+.hero {
+  text-align: center;
+  padding: 10px var(--gutter) 62px;
+  background: url("assets/waves.svg") center bottom / 100% 76px no-repeat;
 }
-.stars::after { content: "✦"; position: absolute; top: -13px; left: -8px; font-size: .84rem; color: var(--gold); }
+.hero img { width: min(34%, 160px); }
+.hero :is(h1, h2) { margin-top: 4px; font-size: clamp(1.9rem, 9.5cqw, 2.4rem); }
+.hero p { margin-top: 2px; color: var(--quiet); font-weight: 700; }
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); padding: 18px var(--gutter) 6px; }
 .tile {
   display: grid;
@@ -103,6 +100,8 @@ h2:focus { outline: none; }
 .content { padding: 8px var(--gutter) 18px; }
 .content > :is(h1, h2:first-child) { margin-bottom: 20px; }
 .notice { padding: 16px; border-radius: var(--radius); margin: 16px 0 4px; background: var(--lime); }
+.notice.serious { background: var(--alert); }
+.notice.serious h2 { color: var(--urgent); }
 .urgent-signs strong { color: var(--urgent); }
 .row { display: flex; gap: var(--gap); padding: 14px 0; border-bottom: 1px solid var(--line); }
 .row > span:first-child { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 50%; color: var(--brand); }
@@ -206,25 +205,25 @@ select { background: var(--paper); }
   padding: 5px 0;
   border-bottom: 1px solid var(--line);
 }
-.profile-table th { text-align: left; font-weight: 400; padding-right: 8px; }
+.profile-table th { text-align: left; font-weight: 400; padding-right: 8px; white-space: nowrap; vertical-align: top; }
+.profile-table .detail { display: block; font-weight: 400; font-size: .88rem; color: var(--quiet); }
 .profile-table td { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
 summary { min-height: 48px; padding-top: 12px; }
 @container (max-width: 342px) {
   .tile { padding: 12px; }
   .content > :is(h1, h2:first-child) { font-size: 1.8rem; }
-  .stars { left: 12%; }
   .grid { padding-inline: 12px; gap: 8px; }
 }
 @container (max-width: 19rem) {
   .grid { grid-template-columns: 1fr; }
   .tile { display: flex; justify-content: flex-start; }
-  .tile .icon:nth-child(2), .stars { display: none; }
+  .tile .icon:nth-child(2) { display: none; }
   .row { display: grid; }
   .camp-link > .icon { display: none; }
-  .landscape { padding: 12px 0; background-image: none; }
-  .landscape .lotus { display: none; }
+  .hero { padding-bottom: 40px; background-size: 100% 50px; }
+  .hero :is(h1, h2) { font-size: 1.6rem; }
   .help { font-size: 1rem; }
   .help .icon { display: none; }
-  .content > :is(h1, h2:first-child), .landscape :is(h1, h2) { font-size: 1.45rem; }
+  .content > :is(h1, h2:first-child) { font-size: 1.45rem; }
   .search .icon { display: none; }
 }
