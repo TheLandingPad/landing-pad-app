@@ -15,7 +15,7 @@ globalThis.substanceDrafts = {
       'Count your drinks and avoid rounds or top-ups, which make it easy to lose track.',
       'Eat before and while drinking, and alternate each drink with water.',
       'Cocaine, speed and MDMA hide how drunk you are, so it’s easy to drink far more than you realise.',
-      'If someone is hard to wake, put them in the recovery position, call 000 and stay with them. Never leave them to sleep it off.'
+      'If someone is hard to wake, put them in the recovery position, get emergency help and stay with them. Never leave them to sleep it off.'
     ],
     factSheet: 'alcohol',
     sources: [
@@ -46,8 +46,8 @@ globalThis.substanceDrafts = {
       'Use your own straw, not a banknote, to avoid passing on hepatitis C or HIV. Crush to a fine powder, switch nostrils and rinse your nose with water before and after.',
       'The effects of a line fade quickly, which makes it easy to keep going. Start small, leave time between lines and decide your limit before you start.',
       'Avoid alcohol and MDMA. Cocaine makes you feel less drunk so you drink more, and MDMA adds to the strain on your heart.',
-      'Opioids have been found in drugs sold as cocaine. Carry naloxone, free from pharmacies without a prescription, and call 000 if someone is very drowsy or has tiny pupils.',
-      'Call 000 for chest pain or trouble breathing. Ask someone to bring the Medics.'
+      'Opioids have been found in drugs sold as cocaine. Carry naloxone, free from pharmacies without a prescription, and get emergency help if someone is very drowsy or has tiny pupils.',
+      'Get emergency help straight away for chest pain or trouble breathing.'
     ],
     factSheet: 'cocaine',
     sources: [festivalGuide, naloxone, emergencyGuide]
@@ -61,7 +61,7 @@ globalThis.substanceDrafts = {
       'Eat about 30 minutes before, then every 2–3 hours. Sports drinks or smoothies help replace electrolytes.',
       'Sip about 500 mL of water an hour when dancing and 250 mL an hour when resting.',
       'Avoid mixing with MDMA, cocaine or alcohol. Stimulants add to heart strain and hide how drunk you are.',
-      'Contact the Medics straight away if your heartbeat feels irregular or you have chest pain.'
+      'Get emergency help straight away if your heartbeat feels irregular or you have chest pain.'
     ],
     factSheet: 'amphetamines',
     sources: [['Australian Commission on Safety and Quality in Health Care · Dexamfetamine', 'https://www.safetyandquality.gov.au/medicine-finder/aspen-dexamfetamine']]
@@ -103,7 +103,7 @@ globalThis.substanceDrafts = {
       'Wait at least 2 hours before taking more, even if it feels like it’s wearing off. Set a timer on your phone.',
       'Never mix with alcohol, benzos, ketamine or opioids.',
       'GBL is stronger than GHB, so it needs a smaller dose. Wait at least 2 hours after eating before taking either.',
-      'If someone can’t be woken, put them in the recovery position, call 000 immediately and stay with them.'
+      'If someone can’t be woken, put them in the recovery position, get emergency help immediately and stay with them.'
     ],
     factSheet: 'ghb',
     sources: [['NSW Health · GHB', 'https://yourroom.health.nsw.gov.au/a-z-of-drugs/Pages/GHB.aspx'], emergencyGuide]
@@ -145,7 +145,7 @@ globalThis.substanceDrafts = {
       'Sip about 500 mL of water an hour when dancing and 250 mL an hour when resting. Don’t gulp.',
       'Take regular breaks somewhere cool. The risk of overheating rises above 25°C.',
       'Don’t combine with antidepressants, tramadol or DXM cough syrup. They raise the risk of serotonin syndrome or seizures.',
-      'If someone is very hot, confused or has rigid muscles, call 000 and get the Medics immediately.'
+      'If someone is very hot, confused or has rigid muscles, get emergency help immediately.'
     ],
     factSheet: 'mdma',
     sources: [festivalGuide, emergencyGuide]
@@ -173,7 +173,7 @@ globalThis.substanceDrafts = {
       'Never crush, break or chew slow-release tablets. This releases the whole dose at once.',
       'Don’t mix with alcohol, benzos such as diazepam, or GHB. Together they can stop your breathing.',
       'Wait at least 5 hours before deciding whether to take more.',
-      'Unexpected drowsiness, tiny pupils or slow breathing can mean an overdose. Call 000 and give naloxone if you have it.'
+      'Unexpected drowsiness, tiny pupils or slow breathing can mean an overdose. Get emergency help and give naloxone if you have it.'
     ],
     factSheet: 'oxycodone',
     sources: [

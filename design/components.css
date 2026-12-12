@@ -101,6 +101,15 @@ h2:focus { outline: none; }
 .content > :is(h1, h2:first-child) { margin-bottom: 20px; }
 .notice { padding: 16px; border-radius: var(--radius); margin: 16px 0 4px; background: var(--lime); }
 .notice.serious { background: var(--alert); }
+/* Get help now: one card for the festival, one for anywhere else. */
+.notice.where { margin: 0 0 14px; }
+.notice.festival { background: var(--honey); }
+.notice.elsewhere { background: var(--alert); }
+.where :is(h2, h3) { display: flex; align-items: center; gap: 8px; font-size: 1.35rem; }
+.where > p { margin-top: 6px; }
+.where :is(.primary, .call) { width: 100%; margin-top: 12px; justify-content: center; text-decoration: none; }
+a[href^="tel:"] { white-space: nowrap; }
+.emergency { margin-top: 14px; padding: 12px 14px; border-radius: var(--radius); background: var(--alert); }
 .notice.serious h2 { color: var(--urgent); }
 .urgent-signs strong { color: var(--urgent); }
 .row { display: flex; gap: var(--gap); padding: 14px 0; border-bottom: 1px solid var(--line); }

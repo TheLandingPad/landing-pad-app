@@ -36,14 +36,14 @@ function tip(symbol, text) {
 
 function support() {
   return `<ul class="tips">
-      ${tip('cross', 'If there are concerning physical symptoms or immediate safety concerns, <strong>contact the Medics.</strong>')}
+      ${tip('cross', '<strong>Physical symptoms or safety concerns?</strong> At Blazing Swan, get the <strong>Medics.</strong> Anywhere else, call <strong>000.</strong>')}
       ${tip('ear', 'Move somewhere <strong>quieter</strong> and less stimulating.')}
       ${tip('heart', 'Stay with <strong>someone you trust.</strong>')}
       ${tip('messages-square', '<strong>Speak calmly</strong> and reassuringly.')}
       ${tip('users-round', '<strong>Avoid crowding,</strong> judging or overwhelming the person with questions.')}
-      <li><button class="row camp-link" data-go="find" aria-label="Ask The Landing Pad for support. Find Landing Pad">
+      <li><button class="row camp-link" data-go="find" aria-label="At Blazing Swan, ask The Landing Pad for support. Find Landing Pad">
         <span>${icon('hand-heart')}</span>
-        <span>Ask <strong>The Landing Pad</strong> for support.</span>
+        <span>At Blazing Swan, ask <strong>The Landing Pad</strong> for support.</span>
         ${icon('chevron-right')}
       </button></li>
     </ul>`;
@@ -141,7 +141,7 @@ const exampleProfile = {
   tips: [
     'Avoid taking anything you can’t identify.',
     'Stay with someone you trust.',
-    'If you feel unwell, get the Medics and tell them what you know.'
+    'If you feel unwell, get emergency help and tell them what you know.'
   ],
   sources: [festivalGuide, emergencyGuide]
 };
@@ -182,7 +182,7 @@ function profiles() {
 }
 
 function aftercare() {
-  return `<p class="urgent-signs"><strong>Call 000 for an ambulance</strong> if someone is struggling to breathe, having a seizure or hard to wake.</p>
+  return `<p class="urgent-signs"><strong>Get emergency help</strong> if someone is struggling to breathe, having a seizure or hard to wake. At Blazing Swan, get the Medics. Anywhere else, call 000.</p>
     <h3 class="subhead">Settling back in</h3>
     <ul class="tips">
       ${tip('moon', '<strong>Make time to rest.</strong> Find a quiet spot. Even if you can’t sleep, you can lie down and take a break.')}
@@ -216,13 +216,24 @@ const pages = {
   care: ['Aftercare', aftercare],
   location: ['Location unavailable', () => `<p>Use the landmarks on the map to find Swan Street at Bliss Way.</p>
     <button class="primary" data-go="find">${icon('map')} Back to directions</button>`],
-  help: ['Get help now', () =>
-    row('circle-alert', 'Call 000 in an emergency', 'In Australia, ask for an ambulance if someone needs urgent medical help.') +
-    row('cross', 'At the festival', 'Contact the Medics. Tell them what’s happening and where you are.') +
-    row('life-buoy', 'No phone coverage?', 'Ask someone nearby to bring a Ranger or Medic. Tell them your nearest landmark.') +
-    `<p class="notice">This preview cannot place a call or send your location.</p>
+  help: ['Get help now', () => `<section class="notice where festival">
+      <h3>${icon('tent')} At Blazing Swan</h3>
+      <p><strong>Unwell, hurt or unsafe?</strong> Go to the Medics.</p>
+      <p><strong>Having a hard time?</strong> Come to The Landing Pad.</p>
+      <button class="primary" data-go="find">${icon('map-pin')} Find them on the map</button>
+    </section>
+    <section class="notice where elsewhere">
+      <h3>${icon('house')} Anywhere else</h3>
+      <p>Home, parties and other events.</p>
+      <button class="help call">${icon('phone')} Call 000</button>
+    </section>
+    <ul class="tips">
+      ${tip('cross', '<strong>Can’t leave the person at Blazing Swan?</strong> Ask anyone nearby to bring a Medic or Ranger. Tell them your nearest landmark.')}
+      ${tip('phone', '<strong>Not sure if it’s serious?</strong> Call Poisons Information on 13 11 26, 24 hours a day.')}
+    </ul>
+    <p class="notice">This preview cannot place a call or send your location.</p>
     <button class="primary" data-go="support">Support a friend ${icon('arrow-right')}</button>`],
-  about: ['About this guide', () => `<p>A festival companion from The Landing Pad crew, in design review.</p>
+  about: ['About this guide', () => `<p>A harm reduction companion from The Landing Pad crew for Blazing Swan, home, parties and other events. In design review.</p>
     <details open><summary>Offline access</summary>The planned app will check every saved file before showing “Ready offline”. This preview demonstrates the screens only.</details>
     <details><summary>Privacy</summary>Lookups stay on this screen. This preview uses no sensors, accounts or trackers.</details>
     <details><summary>Sources &amp; licences</summary>Drafts draw on the workshop guide and crew brief. See the <a href="../CONTENT-LICENSES.md">rights register</a> and <a href="../docs/PRD.md">review plan</a>.</details>`]

@@ -59,6 +59,7 @@ test('crew guide survives offline reopening and detects missing or damaged maps'
   assert.equal(await page.locator('.advice li').count(), 5);
   assert.deepEqual(await page.locator('table caption').allTextContents(), ['DoseRoute · Swallowed', 'Duration']);
   assert.equal(await page.locator('table').first().locator('tr').count(), 5);
+  assert.match(await page.locator('.emergency').innerText(), /At Blazing Swan, get the Medics\. Anywhere else, call 000\./);
   await page.locator('.picker summary').click();
   await page.getByRole('searchbox').fill('cannabis');
   await click('Cannabis');
@@ -76,7 +77,13 @@ test('crew guide survives offline reopening and detects missing or damaged maps'
   await click('Aftercare');
   await page.getByText('When to reach out').waitFor();
   await click('Get help now');
-  assert.equal(await page.getByRole('link', { name: 'Call 000' }).getAttribute('href'), 'tel:000');
+  const call = page.getByRole('link', { name: 'Call 000' });
+  assert.equal(await call.getAttribute('href'), 'tel:000');
+  await page.getByRole('heading', { name: 'At Blazing Swan' }).waitFor();
+  await page.getByRole('heading', { name: 'Anywhere else' }).waitFor();
+  // Both routes to help must fit the first screen of the smallest supported phone.
+  const { y, height } = await call.boundingBox();
+  assert.ok(y + height <= 568, `Call 000 ends at ${y + height}px`);
 
   for (const damage of ['delete', 'corrupt']) {
     await page.evaluate(async ({ overview, damage }) => {

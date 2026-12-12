@@ -48,6 +48,7 @@ function Home() {
 
 function About({ status, retry }: ReturnType<typeof useOffline>) {
   return <>
+    <p>Use this guide at Blazing Swan, at home, at parties or at other events. Where the right help differs, it says what to do at Blazing Swan and anywhere else.</p>
     <p>Crew edition 0.1 · December 2026. The profiles and peer support guidance are drafts awaiting review. The maps show the 2026 layout.</p>
     <h2 className="subhead">{status}</h2>
     {status === 'Save incomplete' ? <p>Some files could not be verified. Reconnect, check your device has space and choose Save again.</p>

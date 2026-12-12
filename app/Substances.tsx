@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { ChevronRight, Search } from 'lucide-react';
+import { Emergency } from './Guide';
 import '../design/profiles.js';
 import wiki from '../content/psychonautwiki.json';
 import combos from '../content/tripsit-combos.json';
@@ -79,6 +80,7 @@ function Profile({ name }: { name: SubstanceName }) {
     <ol className="advice">
       {draft.tips.map(tip => <li key={tip}>{tip}</li>)}
     </ol>
+    <Emergency />
     <details>
       <summary>Sources · Opens online</summary>
       <ul className="sources">

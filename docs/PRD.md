@@ -8,6 +8,8 @@ Refines the 23 November v0.1 proposal. The publisher, event authorisation and re
 
 At a festival, a person supporting a distressed friend should be able to open their phone, find immediate help and read a few calm prompts even when mobile data drops out. The same pocket guide should help them find the camp, understand uncertainty about substances, and find support after going home.
 
+**Dual use.** The guide also serves people at home, at parties and at other events. Wherever the right help differs, say what to do **at Blazing Swan** and **anywhere else**, in that order and with those labels. The escalation rule is the same on every screen: at Blazing Swan, go to the Medics, or The Landing Pad for emotional support. Anywhere else, call 000. Tips that need escalation say “get emergency help”, and the screen carries the shared rule.
+
 Landing Pad is a harm reduction and peer support theme camp. Blazing Swan is the first proposed event. Rangers and Medics remain the people to involve for onsite escalation. Publishing this guide requires their input and the responsible organisation’s approval.
 
 ## Release decision
@@ -42,14 +44,14 @@ See the [rights register](../CONTENT-LICENSES.md#research-and-reuse-rules) and [
 
 Start directly with the Medics prompt. Keep the entire first prompt and **Get help now** visible at 320 × 568 CSS pixels at default text size. Use one icon per prompt. Link the final prompt directly to **Find Landing Pad**. Respect the person’s choices and consent throughout.
 
-- If there are concerning physical symptoms or immediate safety concerns, contact the Medics.
+- Physical symptoms or safety concerns? At Blazing Swan, get the Medics. Anywhere else, call 000.
 - Move somewhere quieter and less stimulating.
 - Stay with someone you trust.
 - Speak calmly and reassuringly.
 - Avoid crowding, judging or overwhelming the person with questions.
-- Ask The Landing Pad for support.
+- At Blazing Swan, ask The Landing Pad for support.
 
-The help screen must show how to reach Rangers and Medics in person, what to do when a call cannot connect and when to seek emergency assistance. In Australia, display **000** for emergencies alongside a clearly labelled dialler action. The user initiates the call. The app cannot dispatch help, transmit location or confirm a response. Obtain event medical and safety approval for all escalation language and indicators. [Australian emergency calls](https://www.acma.gov.au/emergency-calls) · [WHO psychological first aid reference](https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=29)
+The help screen opens with two cards. **At Blazing Swan** sends people to the Medics, or to The Landing Pad if they are having a hard time, and links to the map. **Anywhere else** (home, parties and other events) shows a clearly labelled **Call 000** dialler action. Both actions must fit the first screen at 320 × 568. Below them, explain how to reach a Medic or Ranger without leaving the person and offer the Poisons Information Centre (13 11 26, 24 hours) for uncertain situations. The user initiates the call. The app cannot dispatch help, transmit location or confirm a response. Obtain event medical and safety approval for all escalation language and indicators. [Australian emergency calls](https://www.acma.gov.au/emergency-calls) · [WHO psychological first aid reference](https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=29)
 
 **Pass when** a bystander can reach urgent instructions from every screen in one action with the network disabled. The first screenful of support includes a practical prompt and escalation.
 
@@ -96,7 +98,7 @@ Keep urgent signs visible before the everyday tips. Use short, practical suggest
 
 | Topic | Draft guidance | Research reference |
 | --- | --- | --- |
-| Get urgent help | Call 000 for an ambulance if someone is struggling to breathe, having a seizure or hard to wake. | [Healthdirect · Drug overdose](https://www.healthdirect.gov.au/healthy-living/alcohol-and-drugs/drug-overdose) |
+| Get urgent help | Get emergency help if someone is struggling to breathe, having a seizure or hard to wake: the Medics at Blazing Swan, 000 anywhere else. | [Healthdirect · Drug overdose](https://www.healthdirect.gov.au/healthy-living/alcohol-and-drugs/drug-overdose) |
 | Rest and connection | Make time for quiet rest and check in with someone you trust. Include an example of how to start a conversation. | [Alcohol and Drug Foundation · After partying](https://adf.org.au/insights/alcohol-drugs-partying/) |
 | Appetite | If a full meal feels difficult, try a small snack such as a banana, yoghurt or wholegrain toast. | [Healthdirect · Changes to your appetite](https://www.healthdirect.gov.au/symptoms/changes-to-your-appetite) |
 | Water | Sip water and avoid drinking large amounts at once. | [NSW Health · Stay OK at Music Festivals](https://yourroom.health.nsw.gov.au/stayok) |
@@ -104,9 +106,9 @@ Keep urgent signs visible before the everyday tips. Use short, practical suggest
 
 For each support service, include a short description, geographic coverage, hours, phone number in text, website where available and last verification date. Label actions that need phone service or internet access.
 
-Start the verification queue with Lifeline, Beyond Blue, WA’s Mental Health Emergency Response Line and Rurallink. The earlier draft grouped Peel with all regional WA. Record Perth and Peel separately and check regional and remote hours against Rurallink. Confirm the appropriate service for the event location. [WA Health MHERL](https://emhs.health.wa.gov.au/Hospitals-and-Services/Mental-Health-Alcohol-and-Other-Drugs/Inpatient-and-Other-Services/MHERL) · [Rurallink](https://emhs.health.wa.gov.au/Hospitals-and-Services/Mental-Health-Alcohol-and-Other-Drugs/Inpatient-and-Other-Services/Rurallink)
+Crew build 0.1 lists Lifeline (13 11 14) and the National Alcohol and Other Drug Hotline (1800 250 015), both 24 hours and checked on 12 December 2026. Continue the verification queue with Beyond Blue, WA’s Mental Health Emergency Response Line and Rurallink. The earlier draft grouped Peel with all regional WA. Record Perth and Peel separately and check regional and remote hours against Rurallink. Confirm the appropriate service for the event location. [WA Health MHERL](https://emhs.health.wa.gov.au/Hospitals-and-Services/Mental-Health-Alcohol-and-Other-Drugs/Inpatient-and-Other-Services/MHERL) · [Rurallink](https://emhs.health.wa.gov.au/Hospitals-and-Services/Mental-Health-Alcohol-and-Other-Drugs/Inpatient-and-Other-Services/Rurallink)
 
-**Pass when** a visitor can read tips, urgent signs, GP guidance and contacts offline and identify when to call 000. A named editor must manually verify every published contact before the event. Never suggest that crew monitor requests through the app.
+**Pass when** a visitor can read tips, urgent signs, GP guidance and contacts offline and identify when to get the Medics or call 000. A named editor must manually verify every published contact before the event. Never suggest that crew monitor requests through the app.
 
 ## Shared requirements
 
