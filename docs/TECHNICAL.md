@@ -12,7 +12,9 @@ The [worker](../app/sw.ts) saves the static build as one batch with per-file SHA
 
 The npm override limits the `glob` upgrade to Workbox’s build-time file scanner. Revisit it when Workbox updates its dependency. Run `npm audit` and `npm test` after scanner changes to check the dependency tree and compare the saved inventory with the build output.
 
-The following sections describe the production target. The reviewed content exporter, event expiry, location features, update prompt, download removal, hosting and device trials remain open.
+The [temporary crew preview](../README.md#update-the-crew-preview) uses manual Cloudflare Pages Direct Upload and is publicly accessible. Git pushes do not trigger deployments.
+
+The following sections describe the production target. The reviewed content exporter, event expiry, location features, update prompt, download removal, production hosting and device trials remain open.
 
 ## Architecture
 
@@ -128,7 +130,7 @@ Bundle scripts, fonts and icons locally. Limit CSP to self for default, connecti
 
 ### Public release
 
-1. Confirm domain and publisher. Use one durable address such as https://app.example.org/ (illustrative). Configure a [Pages custom domain](https://developers.cloudflare.com/pages/configuration/custom-domains/), validate TLS and redirect alternative public addresses to it. Keep production behind release approval. Use private local previews for crew drafts.
+1. Confirm domain and publisher. Use one durable address such as https://app.example.org/ (illustrative). Configure a [Pages custom domain](https://developers.cloudflare.com/pages/configuration/custom-domains/), validate TLS and redirect alternative public addresses to it. Keep festival releases separate from the crew preview and require release approval.
 2. In CI run a clean install, type checks, editorial validation, tests, production build and offline browser tests against the output. Archive the exact artefact with checksum, commit and approvals. Deploy only that directory through [Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/). Recheck headers and service worker scope on the public origin.
 3. Put [static headers](https://developers.cloudflare.com/pages/configuration/headers/) in the output. Revalidate HTML, manifest and worker with Cache-Control no-cache. Cache content-hashed assets as immutable for a year. Verify real responses for missing assets. Keep the same origin and worker URL across editions.
 4. Print the canonical URL next to a high-contrast QR code. Include help and a physical map. Share at workshops and on Landing Pad socials before travel. Test scanning from printed stock. Suggested instructions follow.

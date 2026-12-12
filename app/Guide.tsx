@@ -59,7 +59,6 @@ export function Find() {
       <h2 className="subhead">Swan Street at Bliss Way</h2>
       <p>The 2026 map shows Landing Pad opposite Bliss Way near GC 19. Look for the Medics’ cross to the left of Rangers on the map.</p>
     </>}
-    <p className="notice">Check with a Ranger for current locations. These diagrams are from 2026.</p>
     <a className="map-source" href="https://blazingswan.com.au/event-map">Full Blazing Swan map · Online</a>
   </>;
 }

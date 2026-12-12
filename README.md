@@ -22,6 +22,10 @@ Open the local URL Vite prints. Wait for **Ready offline**, switch the browser o
 
 Use `npm run dev` for live editing with offline saving disabled. Run `npm test` with Google Chrome installed to rebuild and exercise the saved guide in a fresh browser context. The test checks all five journeys offline, removes and corrupts a cached map, then verifies recovery.
 
+## Update the crew preview
+
+The temporary crew site is publicly accessible on Cloudflare Pages. A push to GitHub leaves the hosted copy unchanged. To refresh it, run `npm test` and upload the resulting `dist/` folder to the existing Pages project using [Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/). If using a ZIP, place `index.html` at its root. Recheck offline access from the shared URL.
+
 ## Try the design prototype
 
 Open [design/index.html](design/index.html) locally in a browser. Fonts, icons and artwork are bundled. On macOS, run this from the repository root.

@@ -63,7 +63,7 @@ function mapView() {
         ${marker}
       </div>
       <h3 class="subhead">Swan Street at Bliss Way</h3>
-      <p>Look opposite Bliss Way near GC 19. Confirm the location with a Ranger.</p>
+      <p>Look opposite Bliss Way near GC 19.</p>
       <button class="primary" data-go="location">${icon('locate-fixed')} Use my location</button>
       ${row('cross', 'Medics', 'Look for the cross to the left of Rangers on this map.')}
     </div>
@@ -215,7 +215,7 @@ const pages = {
   pairs: ['Interactions', pairs],
   profiles: ['Substances', profiles],
   care: ['Aftercare', aftercare],
-  location: ['Location unavailable', () => `<p>The 2026 diagram shows landmarks only. Ask a Ranger to confirm where Landing Pad is for your event.</p>
+  location: ['Location unavailable', () => `<p>Use the landmarks on the map to find Swan Street at Bliss Way.</p>
     <button class="primary" data-go="find">${icon('map')} Back to directions</button>`],
   help: ['Get help now', () =>
     row('circle-alert', 'Call 000 in an emergency', 'In Australia, ask for an ambulance if someone needs urgent medical help.') +
