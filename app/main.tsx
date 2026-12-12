@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { HashRouter, useLocation, useNavigate } from 'react-router-dom';
+import { HashRouter, Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   ArrowLeft, ArrowRight, Blend, BookOpen, CircleCheck, CloudDownload, HandHeart,
-  Info, LifeBuoy, MapPin, Moon, Sprout, Sun,
+  Heart, Info, LifeBuoy, MapPin, Moon, Sprout, Sun,
 } from 'lucide-react';
-import { Aftercare, Find, Help, Support } from './Guide';
+import { Aftercare, Find, Help, OurApproach, Support } from './Guide';
 import { Interactions, Substances, TripSitCredit } from './Substances';
 import { useOffline } from './offline';
 import lotus from '../design/assets/lotus.svg';
@@ -24,6 +24,9 @@ const destinations = [
   { path: '/aftercare', title: 'Aftercare', icon: Sprout, tint: 'sage', screen: Aftercare },
 ];
 
+const approach = { path: '/our-approach', title: 'Our approach to drug harm reduction', screen: OurApproach };
+const pages = [...destinations, approach];
+
 function Home() {
   const navigate = useNavigate();
   return <>
@@ -40,15 +43,17 @@ function Home() {
         </button>
       )}
     </div>
-    <button className="link centre" onClick={() => navigate('/about')}>
-      <Info className="icon" aria-hidden /> About this guide
-    </button>
+    <nav className="home-links" aria-label="About The Landing Pad">
+      <Link to={approach.path}><Heart className="icon" aria-hidden /> {approach.title}</Link>
+      <Link to="/about"><Info className="icon" aria-hidden /> About this guide</Link>
+    </nav>
   </>;
 }
 
 function About({ status, retry }: ReturnType<typeof useOffline>) {
   return <>
     <p>Use this guide at Blazing Swan, at home, at parties or at other events. Where the right help differs, it says what to do at Blazing Swan and anywhere else.</p>
+    <p className="about-approach"><Link to={approach.path}>{approach.title}</Link></p>
     <p>Crew edition 0.1 · December 2026. The profiles and peer support guidance are drafts awaiting review. The maps show the 2026 layout.</p>
     <h2 className="subhead">{status}</h2>
     {status === 'Save incomplete' ? <p>Some files could not be verified. Reconnect, check your device has space and choose Save again.</p>
@@ -88,7 +93,7 @@ function App() {
   const scroll = useRef<HTMLElement>(null);
   const [night, setNight] = useState(false);
   const offline = useOffline();
-  const page = destinations.find(item => item.path === pathname);
+  const page = pages.find(item => item.path === pathname);
   const help = pathname === '/help';
   const about = pathname === '/about';
   const title = help ? 'Get help now' : about ? 'About this guide' : page?.title;

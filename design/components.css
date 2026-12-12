@@ -111,7 +111,7 @@ h2:focus { outline: none; }
 a[href^="tel:"] { white-space: nowrap; }
 .emergency { margin-top: 14px; padding: 12px 14px; border-radius: var(--radius); background: var(--alert); }
 .notice.serious h2 { color: var(--urgent); }
-.urgent-signs strong { color: var(--urgent); }
+.aftercare-emergency { margin-block: 16px 4px; }
 .row { display: flex; gap: var(--gap); padding: 14px 0; border-bottom: 1px solid var(--line); }
 .row > span:first-child { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 50%; color: var(--brand); }
 .row:nth-of-type(even) > span:first-child { background: var(--honey); }

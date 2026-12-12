@@ -1,8 +1,8 @@
 import { useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
-  ChevronRight, CircleAlert, Cross, Droplet, Ear, HandHeart, Heart, House,
-  Map, MapPin, MessagesSquare, Moon, Phone, Tent, UsersRound, Utensils, type LucideIcon,
+  ChevronRight, CircleAlert, Cross, Ear, HandHeart, Heart, House,
+  Map, MapPin, MessagesSquare, Moon, Phone, Sprout, Tent, UsersRound, Utensils, type LucideIcon,
 } from 'lucide-react';
 import lotus from '../design/assets/lotus.svg';
 import closeUp from '../design/assets/blazing-swan-2026.svg';
@@ -21,6 +21,16 @@ export function Emergency({ lead = 'Emergency?' }: { lead?: string }) {
     <strong>{lead}</strong> At Blazing Swan, get the <strong>Medics</strong>.
     Anywhere else, call <a href="tel:000">000</a>.
   </p>;
+}
+
+export function OurApproach() {
+  return <div className="approach-note">
+    <p>At our PsyCare and Drug Harm Reduction space, we believe in care without judgement.</p>
+    <p>Sharing information about drug harm reduction does not mean we encourage, endorse or promote drug use.</p>
+    <p>Our approach is grounded in compassion, respect and education. Everyone deserves safety, dignity and support, regardless of the choices they make.</p>
+    <p>Drug use exists in our communities. Sharing information and offering support can reduce risks, prevent harm and help people make informed decisions.</p>
+    <p>Because looking after each other is what community is all about. ❤️</p>
+  </div>;
 }
 
 export function Support() {
@@ -100,12 +110,13 @@ const waServices = 'https://emhs.health.wa.gov.au/Hospitals-and-Services/Mental-
 
 export function Aftercare() {
   return <>
-    <p className="urgent-signs"><strong>Get emergency help</strong> if someone is struggling to breathe, having a seizure or hard to wake. At Blazing Swan, get the Medics. Anywhere else, call <a href="tel:000">000</a>.</p>
+    <p>For the first few days after leaving Blazing Swan.</p>
     <h2 className="subhead">Settling back in</h2>
     <ul className="tips">
       <Tip icon={Moon}><strong>Make time to rest.</strong> Find a quiet spot. Even if you can’t sleep, you can lie down and take a break.</Tip>
-      <Tip icon={Utensils}><strong>Start small.</strong> If a meal feels like too much, try a banana, yoghurt or wholegrain toast.</Tip>
-      <Tip icon={Droplet}><strong>Sip water.</strong> Take small sips and avoid drinking a lot at once.</Tip>
+      <Tip icon={Utensils}><strong>Look after the basics.</strong> Eat nourishing food and drink enough water.</Tip>
+      <Tip icon={Sprout}><strong>Get some fresh air.</strong> If you feel up to it, spend some time in nature. Sit in a garden or take a gentle walk somewhere green.</Tip>
+      <Tip icon={Heart}><strong>Give your body a break.</strong> If you’re coming down, avoid using alcohol or other recreational drugs to get through it.</Tip>
       <Tip icon={MessagesSquare}><strong>Check in with a friend.</strong> Try “I’m feeling a bit flat. Can we talk?”</Tip>
     </ul>
     <h2 className="subhead">When to reach out</h2>
@@ -120,12 +131,13 @@ export function Aftercare() {
       <li><a href={waServices + 'MHERL'}>Perth and Peel · Mental Health Emergency Response Line</a></li>
       <li><a href={waServices + 'Rurallink'}>Regional and remote WA · Rurallink</a></li>
     </ul>
+    <p className="aftercare-emergency">If someone has trouble breathing, has a seizure or is hard to wake, call <a href="tel:000">000</a> for an ambulance.</p>
     <details>
       <summary>Sources · Opens online</summary>
       <ul className="sources">
         <li><a href="https://adf.org.au/insights/alcohol-drugs-partying/">Alcohol and Drug Foundation · After a big weekend</a></li>
-        <li><a href="https://www.healthdirect.gov.au/symptoms/changes-to-your-appetite">Healthdirect · Changes to your appetite</a></li>
-        <li><a href="https://yourroom.health.nsw.gov.au/stayok">NSW Health · Water at festivals</a></li>
+        <li><a href="https://adf.org.au/insights/drug-comedowns/">Alcohol and Drug Foundation · Drug comedowns</a></li>
+        <li><a href="https://www.eatforhealth.gov.au/guidelines/australian-guide-healthy-eating">Eat for Health · Australian guide to healthy eating</a></li>
         <li><a href="https://www.healthdirect.gov.au/symptoms/signs-of-mental-health-issues">Healthdirect · Mental health signs</a></li>
         <li><a href="https://www.healthdirect.gov.au/healthy-living/alcohol-and-drugs/drug-overdose">Healthdirect · Overdose signs</a></li>
         <li><a href="https://www.healthdirect.gov.au/poisoning">Healthdirect · Poisons Information Centre</a></li>

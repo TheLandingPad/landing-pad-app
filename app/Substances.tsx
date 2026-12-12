@@ -172,7 +172,7 @@ export function Interactions() {
   }
 
   return <>
-    <p>Choose two substances to see how TripSit rates the combination.</p>
+    <p>Choose two substances to check for interactions.</p>
     <label>First substance
       <select value={first} onChange={event => setFirst(event.target.value)}>
         <option value="">Choose one</option>

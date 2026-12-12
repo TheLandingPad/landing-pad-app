@@ -29,6 +29,22 @@
 .status-bar > span { margin-right: auto; }
 .status-bar button { min-width: 48px; gap: 6px; }
 .status-bar svg { width: 19px; height: 19px; }
+.home-links {
+  flex-direction: column;
+  gap: 0;
+  padding: 6px var(--gutter);
+}
+.home-links a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: var(--target);
+  color: var(--quiet);
+  font-size: .93rem;
+  font-weight: 700;
+}
+.about-approach { margin-block: 12px; }
+.approach-note p + p { margin-top: 1em; }
 .scroll:focus { outline: none; }
 .dock { padding-bottom: max(14px, env(safe-area-inset-bottom)); }
 .call { margin-top: 14px; }

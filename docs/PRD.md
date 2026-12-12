@@ -8,7 +8,7 @@ Refines the 23 November v0.1 proposal. The publisher, event authorisation and re
 
 At a festival, a person supporting a distressed friend should be able to open their phone, find immediate help and read a few calm prompts even when mobile data drops out. The same pocket guide should help them find the camp, understand uncertainty about substances, and find support after going home.
 
-**Dual use.** The guide also serves people at home, at parties and at other events. Wherever the right help differs, say what to do **at Blazing Swan** and **anywhere else**, in that order and with those labels. The escalation rule is the same on every screen: at Blazing Swan, go to the Medics, or The Landing Pad for emotional support. Anywhere else, call 000. Tips that need escalation say “get emergency help”, and the screen carries the shared rule.
+**Dual use.** The guide also serves people at home, at parties and at other events. On screens that cover both settings, say what to do **at Blazing Swan** and **anywhere else**, in that order and with those labels. At Blazing Swan, go to the Medics, or The Landing Pad for emotional support. Anywhere else, call 000. Aftercare covers the first few days after leaving Blazing Swan.
 
 Landing Pad is a harm reduction and peer support theme camp. Blazing Swan is the first proposed event. Rangers and Medics remain the people to involve for onsite escalation. Publishing this guide requires their input and the responsible organisation’s approval.
 
@@ -94,21 +94,22 @@ For low-risk ratings, add that low risk is not the same as safe. Avoid reassurin
 
 ### 5. Aftercare
 
-Keep urgent signs visible before the everyday tips. Use short, practical suggestions for the first days back home. The following draft content needs clinical review before release.
+Open with short, practical suggestions for the first few days after leaving Blazing Swan. Put the 000 guidance after the support contacts and before the sources. The following draft content needs clinical review before release.
 
 | Topic | Draft guidance | Research reference |
 | --- | --- | --- |
-| Get urgent help | Get emergency help if someone is struggling to breathe, having a seizure or hard to wake: the Medics at Blazing Swan, 000 anywhere else. | [Healthdirect · Drug overdose](https://www.healthdirect.gov.au/healthy-living/alcohol-and-drugs/drug-overdose) |
+| Get urgent help | If someone has trouble breathing, has a seizure or is hard to wake, call 000 for an ambulance. | [Healthdirect · Drug overdose](https://www.healthdirect.gov.au/healthy-living/alcohol-and-drugs/drug-overdose) |
 | Rest and connection | Make time for quiet rest and check in with someone you trust. Include an example of how to start a conversation. | [Alcohol and Drug Foundation · After partying](https://adf.org.au/insights/alcohol-drugs-partying/) |
-| Appetite | If a full meal feels difficult, try a small snack such as a banana, yoghurt or wholegrain toast. | [Healthdirect · Changes to your appetite](https://www.healthdirect.gov.au/symptoms/changes-to-your-appetite) |
-| Water | Sip water and avoid drinking large amounts at once. | [NSW Health · Stay OK at Music Festivals](https://yourroom.health.nsw.gov.au/stayok) |
+| Food and water | Eat nourishing food and drink enough water. | [Eat for Health · Australian guide to healthy eating](https://www.eatforhealth.gov.au/guidelines/australian-guide-healthy-eating) |
+| Fresh air | If you feel up to it, spend some time in nature. Sit in a garden or take a gentle walk somewhere green. | [Alcohol and Drug Foundation · After partying](https://adf.org.au/insights/alcohol-drugs-partying/) |
+| Comedown | Avoid using alcohol or other recreational drugs to get through a comedown. | [Alcohol and Drug Foundation · Drug comedowns](https://adf.org.au/insights/drug-comedowns/) |
 | Ongoing concerns | Encourage a GP conversation if low mood, anxiety or changes in sleep are worrying, worsening or affecting daily life. | [Healthdirect · Signs of mental health issues](https://www.healthdirect.gov.au/symptoms/signs-of-mental-health-issues) |
 
 For each support service, include a short description, geographic coverage, hours, phone number in text, website where available and last verification date. Label actions that need phone service or internet access.
 
 Crew build 0.1 lists Lifeline (13 11 14) and the National Alcohol and Other Drug Hotline (1800 250 015), both 24 hours and checked on 12 December 2026. Continue the verification queue with Beyond Blue, WA’s Mental Health Emergency Response Line and Rurallink. The earlier draft grouped Peel with all regional WA. Record Perth and Peel separately and check regional and remote hours against Rurallink. Confirm the appropriate service for the event location. [WA Health MHERL](https://emhs.health.wa.gov.au/Hospitals-and-Services/Mental-Health-Alcohol-and-Other-Drugs/Inpatient-and-Other-Services/MHERL) · [Rurallink](https://emhs.health.wa.gov.au/Hospitals-and-Services/Mental-Health-Alcohol-and-Other-Drugs/Inpatient-and-Other-Services/Rurallink)
 
-**Pass when** a visitor can read tips, urgent signs, GP guidance and contacts offline and identify when to get the Medics or call 000. A named editor must manually verify every published contact before the event. Never suggest that crew monitor requests through the app.
+**Pass when** a visitor can read tips, GP guidance and contacts offline and identify when to call 000. A named editor must manually verify every published contact before the event. Never suggest that crew monitor requests through the app.
 
 ## Shared requirements
 

@@ -182,12 +182,13 @@ function profiles() {
 }
 
 function aftercare() {
-  return `<p class="urgent-signs"><strong>Get emergency help</strong> if someone is struggling to breathe, having a seizure or hard to wake. At Blazing Swan, get the Medics. Anywhere else, call 000.</p>
+  return `<p>For the first few days after leaving Blazing Swan.</p>
     <h3 class="subhead">Settling back in</h3>
     <ul class="tips">
       ${tip('moon', '<strong>Make time to rest.</strong> Find a quiet spot. Even if you can’t sleep, you can lie down and take a break.')}
-      ${tip('utensils', '<strong>Start small.</strong> If a meal feels like too much, try a banana, yoghurt or wholegrain toast.')}
-      ${tip('droplet', '<strong>Sip water.</strong> Take small sips and avoid drinking a lot at once.')}
+      ${tip('utensils', '<strong>Look after the basics.</strong> Eat nourishing food and drink enough water.')}
+      ${tip('sprout', '<strong>Get some fresh air.</strong> If you feel up to it, spend some time in nature. Sit in a garden or take a gentle walk somewhere green.')}
+      ${tip('heart', '<strong>Give your body a break.</strong> If you’re coming down, avoid using alcohol or other recreational drugs to get through it.')}
       ${tip('messages-square', '<strong>Check in with a friend.</strong> Try “I’m feeling a bit flat. Can we talk?”')}
     </ul>
     <h3 class="subhead">When to reach out</h3>
@@ -197,11 +198,12 @@ function aftercare() {
     <details><summary>Regional and remote WA</summary>Rurallink</details>
     <details><summary>Across Australia</summary>Lifeline and Beyond Blue</details>
     <p class="notice">Crew preview · Verified hours and contact options will appear here after review.</p>
+    <p class="aftercare-emergency">If someone has trouble breathing, has a seizure or is hard to wake, call 000 for an ambulance.</p>
     <details><summary>Sources · Opens online</summary>
       <ul class="sources">
         <li><a href="https://adf.org.au/insights/alcohol-drugs-partying/">Alcohol and Drug Foundation · After a big weekend</a></li>
-        <li><a href="https://www.healthdirect.gov.au/symptoms/changes-to-your-appetite">Healthdirect · Changes to your appetite</a></li>
-        <li><a href="https://yourroom.health.nsw.gov.au/stayok">NSW Health · Water at festivals</a></li>
+        <li><a href="https://adf.org.au/insights/drug-comedowns/">Alcohol and Drug Foundation · Drug comedowns</a></li>
+        <li><a href="https://www.eatforhealth.gov.au/guidelines/australian-guide-healthy-eating">Eat for Health · Australian guide to healthy eating</a></li>
         <li><a href="https://www.healthdirect.gov.au/symptoms/signs-of-mental-health-issues">Healthdirect · Mental health signs</a></li>
         <li><a href="https://www.healthdirect.gov.au/healthy-living/alcohol-and-drugs/drug-overdose">Healthdirect · Overdose signs</a></li>
       </ul>
