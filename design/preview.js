@@ -1,5 +1,5 @@
 const byId = id => document.getElementById(id);
-const phones = document.querySelectorAll('.phone');
+const phones = [...document.querySelectorAll('.phone')];
 const logo = '<img class="lotus" src="assets/lotus.svg" alt="">';
 
 function icon(name) {
@@ -11,11 +11,9 @@ const destinations = [
   ['find', 'Find Landing Pad', 'map-pin', 'honey'],
   ['pairs', 'Interactions', 'blend', 'peach'],
   ['profiles', 'Substances', 'book-open', 'lime'],
-  ['map', 'Festival map', 'map', 'lime'],
   ['care', 'Aftercare', 'sprout', 'sage']
 ];
-const names = ['Alcohol', 'Cannabis', 'Cocaine', 'Dexamphetamine', 'Diazepam (Valium)',
-  'DMT', 'GHB', 'Ketamine', 'LSD', 'MDMA', 'Mushrooms (psilocybin)', 'Oxycodone'];
+const names = Object.keys(substanceDrafts);
 
 function home() {
   const tiles = destinations.map(([id, label, symbol, tint]) => `
@@ -33,32 +31,51 @@ function row(symbol, title, detail) {
     <div><h3>${title}</h3><p>${detail}</p></div></div>`;
 }
 
-const escalation = `<div class="alert"><h3>${icon('circle-alert')} Immediate danger?</h3>
-  <p>Call <strong>000</strong> in Australia. Get a Ranger or Medic to help.</p></div>`;
-
-function support() {
-  return escalation +
-    row('messages-square', 'Ask first', '“Would you like me to sit with you?” Give them time to answer.') +
-    row('ear', 'Listen without judgement', 'Let them set the pace. It’s okay to sit together in silence.') +
-    row('heart', 'Make space', 'Ask if they’d prefer somewhere quieter. Check before touching them.') +
-    `<button class="link" data-go="find">${icon('map-pin')} Find Landing Pad ${icon('arrow-right')}</button>`;
+function tip(symbol, text) {
+  return `<li class="row"><span>${icon(symbol)}</span><p>${text}</p></li>`;
 }
 
-function mapView(findCamp) {
-  const illustration = `<div class="map">
-    <img src="assets/example-map.svg" alt="Fictional camp at Gum Road near Sun Loop">
-    <span class="pin">${logo}</span><span class="pin-label">Landing Pad</span>
-    <span role="img" class="medic" aria-label="Medics">${icon('cross')}</span>
-    <span class="sample">Fictional map</span></div>`;
-  if (findCamp) {
-    return illustration + `<h3 class="subhead">By the gum trees</h3>
-      <p>From Sun Loop, follow Gum Road to the lotus flag. Ask a Ranger if unsure.</p>
+function support() {
+  return `<ul class="tips">
+      ${tip('cross', 'If there are concerning physical symptoms or immediate safety concerns, <strong>contact the Medics.</strong>')}
+      ${tip('ear', 'Move somewhere <strong>quieter</strong> and less stimulating.')}
+      ${tip('heart', 'Stay with <strong>someone you trust.</strong>')}
+      ${tip('messages-square', '<strong>Speak calmly</strong> and reassuringly.')}
+      ${tip('users-round', '<strong>Avoid crowding,</strong> judging or overwhelming the person with questions.')}
+      <li><button class="row camp-link" data-go="find" aria-label="Ask The Landing Pad for support. Find Landing Pad">
+        <span>${icon('hand-heart')}</span>
+        <span>Ask <strong>The Landing Pad</strong> for support.</span>
+        ${icon('chevron-right')}
+      </button></li>
+    </ul>`;
+}
+
+function mapView() {
+  const marker = `<span class="pin">${logo}</span><span class="pin-label">Landing Pad</span>`;
+  return `<p class="edition">Blazing Swan 2026 · Simplified maps</p>
+    <div class="map-switch" role="group" aria-label="Map view">
+      <button data-view="near" aria-pressed="true">${icon('map-pin')} Close-up</button>
+      <button data-view="wide" aria-pressed="false">${icon('map')} Wider map</button>
+    </div>
+    <div data-map="near">
+      <div class="map">
+        <img src="assets/blazing-swan-2026.svg" alt="Landing Pad opposite Bliss Way on Swan Street. Rangers and Medics are to its left on this map.">
+        ${marker}
+      </div>
+      <h3 class="subhead">Swan Street at Bliss Way</h3>
+      <p>Look opposite Bliss Way near GC 19. Confirm the location with a Ranger.</p>
       <button class="primary" data-go="location">${icon('locate-fixed')} Use my location</button>
-      <button class="link centre" data-go="map">Map &amp; services ${icon('arrow-right')}</button>`;
-  }
-  return illustration + row('cross', 'Medics', 'Sun Loop · Look for the cross.') +
-    row('map-pin', 'Landing Pad', 'Gum Road · Look for the lotus flag.') +
-    `<button data-go="find" class="link">Camp directions ${icon('arrow-right')}</button>`;
+      ${row('cross', 'Medics', 'Look for the cross to the left of Rangers on this map.')}
+    </div>
+    <div data-map="wide" hidden>
+      <div class="map">
+        <img src="assets/blazing-swan-2026-overview.svg" alt="The Esplanade curves around Cave Rock past the Temple and Effigy. Music camps are on the right. Landing Pad is below the Effigy, across from Bliss Way.">
+        ${marker}
+      </div>
+      <h3 class="subhead">From the music camps</h3>
+      <p>From 6105, Abode or Funkazba, look for Swan Street on the Esplanade near the Effigy. Landing Pad is past Cross Road, opposite Bliss Way.</p>
+    </div>
+    <a class="map-source" href="https://blazingswan.com.au/event-map">Full Blazing Swan map · Online</a>`;
 }
 
 function pairs() {
@@ -82,38 +99,127 @@ function updatePair(phone) {
        <p>The risks are unknown. A missing assessment gives no assurance of safety.</p></div>` : '';
 }
 
+// The reference image identifies neither a substance nor a route.
+const exampleRoutes = [{
+  route: 'Unspecified',
+  doses: [
+    ['Threshold', '5 mg'],
+    ['Light', '10–15 mg'],
+    ['Common', '15–25 mg'],
+    ['Strong', '25–45 mg'],
+    ['Heavy', '45+ mg']
+  ],
+  duration: [
+    ['Total', '5–7 h'],
+    ['Onset', '20–40 min'],
+    ['Come up', '60–90 min'],
+    ['Peak', '60–90 min'],
+    ['Offset', '2.5–3.5 h'],
+    ['After effects', '2–4 h']
+  ]
+}];
+
+function profileTable(title, route, rows) {
+  return `<table class="profile-table">
+    <caption><span>${title}</span>${route ? `<span class="route">Route · ${route}</span>` : ''}</caption>
+    <tbody>${rows.map(([label, value]) =>
+      `<tr><th scope="row">${label}</th><td>${value}</td></tr>`
+    ).join('')}</tbody>
+  </table>`;
+}
+
+function routeTables(routes) {
+  return routes.map(({route, doses, duration}) =>
+    profileTable('Dose', route, doses) +
+    profileTable('Duration', routes.length > 1 ? route : '', duration)
+  ).join('');
+}
+
+const exampleProfile = {
+  category: 'Unspecified',
+  effects: 'The substance is unknown. These figures alone can’t tell you what effects to expect.',
+  risk: 'An unknown substance may have different contents or strength than expected.',
+  tips: [
+    'Avoid taking anything you can’t identify.',
+    'Stay with someone you trust.',
+    'If you feel unwell, get the Medics and tell them what you know.'
+  ],
+  sources: [festivalGuide, emergencyGuide]
+};
+
+function profile(name) {
+  const example = name === 'Example profile';
+  const data = example ? exampleProfile : substanceDrafts[name];
+  const sources = [...data.sources];
+  if (data.factSheet) {
+    sources.unshift([`Alcohol and Drug Foundation · ${name}`, `https://adf.org.au/drug-facts/${data.factSheet}/`]);
+  }
+  return `<p class="example-note">${example ? 'Design example only · Unverified figures' : 'Draft · Awaiting clinical review'}</p>
+    <p class="category"><strong>Category</strong> ${data.category}</p>
+    <p><strong>Effects</strong> ${data.effects}</p>
+    ${example ? routeTables(exampleRoutes) : `<h3 class="subhead">Dose &amp; duration</h3>
+      <p>There are no reviewed ranges for this substance yet.</p>`}
+    <h3 class="subhead">Main risk</h3>
+    <p>${data.risk}</p>
+    <h3 class="subhead">3 harm reduction tips</h3>
+    <ol class="advice">${data.tips.map(text => `<li>${text}</li>`).join('')}</ol>
+    <details><summary>Sources · Opens online</summary>
+      <ul class="sources">${sources.map(([title, url]) =>
+        `<li><a href="${url}">${title}</a></li>`).join('')}</ul>
+    </details>`;
+}
+
 function profiles() {
-  return `<label class="search">${icon('search')}<input type="search" aria-label="Search by name or alias"
-    placeholder="Search by name or alias"></label>
-    <p class="small" role="status"></p>
-    <div class="list">${names.map(name =>
-      `<button data-go="profile" data-name="${name}">${name} ${icon('chevron-right')}</button>`
-    ).join('')}</div>`;
+  return `<details class="picker">
+      <summary><span class="sr">Choose a substance. Selected </span><span class="selection">Example profile</span>${icon('chevron-right')}</summary>
+      <label class="search">${icon('search')}<input type="search" aria-label="Search by name or alias"
+        placeholder="Search by name or alias"></label>
+      <p role="status"></p>
+      <div class="list">${['Example profile', ...names].map(name =>
+        `<button data-name="${name}">${name}</button>`
+      ).join('')}</div>
+    </details>
+    <div class="profile">${profile('Example profile')}</div>`;
 }
 
 function aftercare() {
-  return `<p>If things still feel difficult after the festival, you can reach out for support.</p>
+  return `<p class="urgent-signs"><strong>Call 000 for an ambulance</strong> if someone is struggling to breathe, having a seizure or hard to wake.</p>
+    <h3 class="subhead">Settling back in</h3>
+    <ul class="tips">
+      ${tip('moon', '<strong>Make time to rest.</strong> Find a quiet spot. Even if you can’t sleep, you can lie down and take a break.')}
+      ${tip('utensils', '<strong>Start small.</strong> If a meal feels like too much, try a banana, yoghurt or wholegrain toast.')}
+      ${tip('droplet', '<strong>Sip water.</strong> Take small sips and avoid drinking a lot at once.')}
+      ${tip('messages-square', '<strong>Check in with a friend.</strong> Try “I’m feeling a bit flat. Can we talk?”')}
+    </ul>
+    <h3 class="subhead">When to reach out</h3>
+    <p>Talk to a GP if low mood, anxiety or changes in sleep worry you, get worse or make daily life harder.</p>
     <h3 class="subhead">Support in WA</h3>
     <details><summary>Perth and Peel</summary>Mental Health Emergency Response Line</details>
     <details><summary>Regional and remote WA</summary>Rurallink</details>
     <details><summary>Across Australia</summary>Lifeline and Beyond Blue</details>
-    <p class="notice">Crew preview · Verified hours and contact options will appear here after review.</p>`;
+    <p class="notice">Crew preview · Verified hours and contact options will appear here after review.</p>
+    <details><summary>Sources · Opens online</summary>
+      <ul class="sources">
+        <li><a href="https://adf.org.au/insights/alcohol-drugs-partying/">Alcohol and Drug Foundation · After a big weekend</a></li>
+        <li><a href="https://www.healthdirect.gov.au/symptoms/changes-to-your-appetite">Healthdirect · Changes to your appetite</a></li>
+        <li><a href="https://yourroom.health.nsw.gov.au/stayok">NSW Health · Water at festivals</a></li>
+        <li><a href="https://www.healthdirect.gov.au/symptoms/signs-of-mental-health-issues">Healthdirect · Mental health signs</a></li>
+        <li><a href="https://www.healthdirect.gov.au/healthy-living/alcohol-and-drugs/drug-overdose">Healthdirect · Overdose signs</a></li>
+      </ul>
+    </details>`;
 }
 
 const pages = {
   support: ['Support a friend', support],
-  find: ['Find Landing Pad', () => mapView(true)],
-  map: ['Festival map', () => mapView(false)],
+  find: ['Find Landing Pad', mapView],
   pairs: ['Interactions', pairs],
   profiles: ['Substances', profiles],
   care: ['Aftercare', aftercare],
-  profile: ['', () => `<p class="notice">Draft profile · Awaiting review</p>
-    <h3 class="subhead">Main concern</h3><p>Reviewed risk information will appear here.</p>
-    <h3 class="subhead">Harm reduction</h3><p>Three practical points, timing and sources are pending review.</p>
-    <button class="link" data-go="profiles">${icon('arrow-left')} All substances</button>`],
-  location: ['Location unavailable', () => `<p>This preview keeps location off. You can still use the map or ask a Ranger for directions.</p>
+  location: ['Location unavailable', () => `<p>The 2026 diagram shows landmarks only. Ask a Ranger to confirm where Landing Pad is for your event.</p>
     <button class="primary" data-go="find">${icon('map')} Back to directions</button>`],
-  help: ['Get help now', () => escalation +
+  help: ['Get help now', () =>
+    row('circle-alert', 'Call 000 in an emergency', 'In Australia, ask for an ambulance if someone needs urgent medical help.') +
+    row('cross', 'At the festival', 'Contact the Medics. Tell them what’s happening and where you are.') +
     row('life-buoy', 'No phone coverage?', 'Ask someone nearby to bring a Ranger or Medic. Tell them your nearest landmark.') +
     `<p class="notice">This preview cannot place a call or send your location.</p>
     <button class="primary" data-go="support">Support a friend ${icon('arrow-right')}</button>`],
@@ -123,10 +229,10 @@ const pages = {
     <details><summary>Sources &amp; licences</summary>Drafts draw on the workshop guide and crew brief. See the <a href="../CONTENT-LICENSES.md">rights register</a> and <a href="../docs/PRD.md">review plan</a>.</details>`]
 };
 
-function show(phone, page, focus = false, name = '') {
+function show(phone, page, focus = false) {
   const atHome = page === 'home';
-  const heading = atHome ? 'The Landing Pad' : name || pages[page][0];
-  phone.setAttribute('aria-label', heading);
+  const heading = atHome ? 'The Landing Pad' : pages[page][0];
+  phone.setAttribute('aria-label', `${heading} · Preview ${phones.indexOf(phone) + 1}`);
   const content = atHome ? home() : `
     <div class="bar"><button data-go="home">${icon('arrow-left')} Home</button>${logo}</div>
     <div class="content"><h2>${heading}</h2>${pages[page][1]()}</div>`;
@@ -144,23 +250,48 @@ function reset() {
   for (const phone of phones) show(phone, phone.dataset.start);
 }
 
+function filterProfiles(picker) {
+  const term = picker.querySelector('input').value.trim().toLowerCase();
+  let count = 0;
+  for (const button of picker.querySelectorAll('[data-name]')) {
+    button.hidden = !button.dataset.name.toLowerCase().includes(term);
+    if (!button.hidden) count++;
+  }
+  picker.querySelector('[role=status]').textContent = count ? '' : 'No matches. Try another name.';
+}
+
 for (const phone of phones) {
   phone.addEventListener('click', event => {
     const button = event.target.closest('[data-go]');
-    if (button) show(phone, button.dataset.go, true, button.dataset.name);
+    if (button) return show(phone, button.dataset.go, true);
+
+    const view = event.target.closest('[data-view]');
+    if (view) {
+      for (const control of phone.querySelectorAll('[data-view]')) {
+        control.setAttribute('aria-pressed', String(control === view));
+      }
+      for (const panel of phone.querySelectorAll('[data-map]')) {
+        panel.hidden = panel.dataset.map !== view.dataset.view;
+      }
+      return;
+    }
+
+    const option = event.target.closest('[data-name]');
+    if (!option) return;
+    const picker = option.closest('.picker');
+    picker.querySelector('.selection').textContent = option.dataset.name;
+    phone.querySelector('.profile').innerHTML = profile(option.dataset.name);
+    picker.open = false;
+    picker.querySelector('input').value = '';
+    filterProfiles(picker);
+    picker.querySelector('summary').focus();
+    phone.querySelector('.scroll').scrollTop = 0;
   });
   phone.addEventListener('change', event => {
     if (event.target.matches('select')) updatePair(phone);
   });
   phone.addEventListener('input', event => {
-    if (!event.target.matches('input')) return;
-    const term = event.target.value.trim().toLowerCase();
-    let count = 0;
-    for (const button of phone.querySelectorAll('[data-name]')) {
-      button.hidden = !button.dataset.name.toLowerCase().includes(term);
-      if (!button.hidden) count++;
-    }
-    phone.querySelector('[role=status]').textContent = count ? '' : 'No matches. Try another name.';
+    if (event.target.matches('.picker input')) filterProfiles(event.target.closest('.picker'));
   });
 }
 
@@ -171,7 +302,7 @@ function renderGuide() {
       <h2>The Landing Pad</h2><p>Festival companion</p></div>
     <div class="type-panel"><small>Typography</small>
       <h2>Support a friend</h2><p>Fraunces · 800 · Headings</p>
-      <h3>Would you like me to sit with you?</h3><p>DM Sans · 400 / 700 · Body and controls</p></div>
+      <h3>Stay with someone you trust.</h3><p>DM Sans · 400 / 700 · Body and controls</p></div>
     <div class="palette">${colours.map(key => `<div><div class="swatch" style="background:var(--${key})"></div>
       <b>${key}</b><code>${tokens.getPropertyValue('--'+key).trim()}</code></div>`).join('')}</div>
     <div class="pattern"><small>Action hierarchy</small>

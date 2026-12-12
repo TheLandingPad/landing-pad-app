@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 270">
+  <title>Blazing Swan 2026 · Landing Pad and nearby services</title>
+  <desc>Schematic of Swan Street at Bliss Way. The Landing Pad is opposite Bliss Way. Rangers and Medics are farther left on the map.</desc>
+  <defs>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#858d43" opacity=".3"/>
+    </pattern>
+    <g id="roads" fill="none" stroke-linejoin="round">
+      <path d="M-16 24H251 M245-10L264 285 M256 148H375 M258 207H375 M260 260H375"/>
+      <path d="M155 24L138 161 96 278 M138 161L37 246 M138 161L168 264"/>
+      <path d="M253 115Q204 124 201 165L188 256 M-10 232Q25 250 99 249T213 291"/>
+      <path d="M93 24L-12 133"/>
+    </g>
+  </defs>
+  <rect width="360" height="270" fill="#f7edcd"/>
+  <path d="M-6 135L86 44 149 45 137 164 29 250H-6Z" fill="#e4e9cf"/>
+  <path d="M154 36H244L253 114Q209 118 202 166L187 264 137 160Z" fill="#dbe5bf"/>
+  <path d="M251 25H364V145H255Z" fill="#eddfb6"/>
+  <path d="M261 158H360V265H261Z" fill="#e2e9bb"/>
+  <path d="M-6 135L86 44 149 45 137 164 29 250H-6ZM251 25H364V145H255Z" fill="url(#dots)"/>
+  <g fill="#d9c68a" opacity=".65">
+    <rect x="20" y="46" width="26" height="16" rx="3"/>
+    <rect x="9" y="68" width="17" height="12" rx="3"/>
+    <rect x="164" y="49" width="31" height="15" rx="4"/>
+    <rect x="200" y="49" width="22" height="15" rx="4"/>
+    <rect x="280" y="72" width="36" height="18" rx="3"/>
+    <rect x="280" y="97" width="22" height="14" rx="3"/>
+    <rect x="323" y="85" width="27" height="26" rx="4"/>
+  </g>
+  <use xlink:href="#roads" stroke="#e0cb8c" stroke-width="24"/>
+  <use xlink:href="#roads" stroke="#fffef5" stroke-width="21"/>
+  <g font-family="system-ui, sans-serif" font-size="13" font-weight="650" fill="#555936" text-anchor="middle">
+    <text x="119" y="29">Cross Road</text>
+    <text transform="translate(254 61) rotate(-94)">Swan St</text>
+    <text x="311" y="153">Bliss Way</text>
+    <text x="311" y="187">GC 19</text>
+    <text x="311" y="239">GC 20</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <circle cx="57" cy="176" r="17" fill="#fffef5" stroke="#973923" stroke-width="2"/>
+    <path fill="#973923" d="M54 166h6v7h7v6h-7v7h-6v-7h-7v-6h7z"/>
+    <rect x="19" y="197" width="76" height="24" rx="8" fill="#fffef5"/>
+    <text x="57" y="214" fill="#80301f">Medics</text>
+    <circle cx="171" cy="188" r="17" fill="#fffef5" stroke="#665131" stroke-width="2"/>
+    <path fill="#665131" d="M159 189q1-3 6 0l2-8q4 2 8 0l2 8q5-3 6 0-2 6-12 6t-12-6"/>
+    <rect x="129" y="209" width="84" height="24" rx="8" fill="#fffef5"/>
+    <text x="171" y="226" fill="#604726">Rangers</text>
+  </g>
+</svg>

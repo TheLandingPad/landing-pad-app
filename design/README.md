@@ -10,7 +10,7 @@ The workshop guide opens with three petals above water. This [redrawn lotus](ass
 
 Use the full mark at 48 CSS pixels wide or larger with a quarter of its height clear on every side. Keep its aspect ratio. Place olive on cream, or use the light treatment on dark olive. When the name is present, give the image empty alt text. When the logo stands alone, use “The Landing Pad”.
 
-The guide’s striped edges become a [low horizon](assets/hills.svg) on home. Keep the landscape away from urgent guidance and dense reading. The [fictional map](assets/example-map.svg) demonstrates pin hierarchy. Replace it and every place name with an authorised event edition before field testing.
+The guide’s striped edges become a [low horizon](assets/hills.svg) on home. Keep the landscape away from urgent guidance and dense reading. The [close-up](assets/blazing-swan-2026.svg) and [wider schematic](assets/blazing-swan-2026-overview.svg) share the orientation of the [2026 event map](https://blazingswan.com.au/event-map). Use these landmarks for design review only. Confirm the event edition and placement before field testing.
 
 ## Typography
 
@@ -46,11 +46,14 @@ At night use #20251B paper, #FFFCEB text, citron actions and #FFB399 urgent cont
 
 ## Interaction patterns
 
-- **Home.** Six labelled tiles in two columns, switching to one when type needs space. Put friend support and camp directions first. Use a 20 px gutter, 12 px gaps, 18 px corners and a minimum 48 px app target. The preview toolbar sits outside the app.
-- **Urgent help.** Keep the solid terracotta action in its own bottom area, above the device safe inset. Keep body content scrollable to its final line. Use a light alert panel above the first practical peer prompt. Keep escalation visible with no disclosure step.
-- **Peer prompts.** Lead with one verb, then one or two short sentences. Offer wording a friend can say aloud. Ask permission and give the other person time. Keep decoration still.
+- **Home.** Five labelled tiles. Pair friend support with camp directions, then interactions with substances. Let Aftercare span the final row. Switch to one column when type needs space. Use a 20 px gutter, 12 px gaps, 18 px corners and a minimum 48 px app target. The preview toolbar sits outside the app.
+- **Urgent help.** Keep the solid terracotta action in its own bottom area, above the device safe inset. Keep body content scrollable to its final line. Show the emergency number and instructions on **Get help now**.
+- **Peer prompts.** Start directly with the Medics prompt. Use six short, icon-led rows. Emphasise the key words and make the final Landing Pad row a link to the map.
+- **Aftercare.** Show urgent signs first, then short tips for rest, food, hydration and connection. Keep the GP prompt visible above the service list. Put online references in a disclosure.
 - **Search and pairs.** Use native labelled controls. Announce no matches and assessment changes politely. Prevent duplicate choices. Clear stale results immediately. A missing record must explicitly communicate uncertainty. Separate concern, confidence and evidence on reviewed cards.
-- **Wayfinding.** Show the landmark and written fallback before permission. Use the lotus for camp, a distinct service symbol and a matching text list. Keep directions available after location denial. Label map edition and accuracy in production.
+- **Substance profile.** Show the category and one or two plain-language sentences about effects under the selector. Follow the tables with the main risk, three numbered harm reduction tips and a disclosure containing the sources.
+- **Dose and duration.** Embed [two-column tables](substance-profile.png) after the effects summary. Set the route of administration beside Dose. Repeat the pair of tables for each route, labelling both headings when there are multiple routes. Left-align row labels, right-align values with units and put total duration first. The preview uses the supplied image’s numbers solely as an anonymous design example.
+- **Wayfinding.** Open Find Landing Pad on Close-up. Keep the lotus, Swan Street and Bliss Way visible in both views. On Wider map, use musical notes for music camps and stars for the Temple and Effigy. Pair each view with its own written directions. Keep the map switch, event edition and landmarks available without location permission.
 - **Saved state.** Show saving progress, incomplete with retry, or ready with edition. Retain the last valid edition through failed updates. Do not show a check mark until the worker verifies the files.
 - **Navigation.** Use a visible focus outline and move focus to the new screen heading. Keep Home reachable. In production support browser Back, assistive technology, reduced motion and touch without hover.
 

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 350">
+  <title>Blazing Swan 2026 · Music camps and Landing Pad</title>
+  <desc>6105, Abode and Funkazba sit along the bend of the Esplanade beyond the Effigy. Swan Street connects the Esplanade to Cross Road, then Bliss Way opposite Landing Pad.</desc>
+  <defs>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#858d43" opacity=".32"/>
+    </pattern>
+    <g id="roads" fill="none">
+      <path d="M-10 171H109C151 185 173 192 232 192Q279 191 292 135L317 43C327 2 260 13 302 53L313 61"/>
+      <path d="M109 171L103 91Q102 63 131 72Q151 90 105 109"/>
+      <path d="M111 171Q91 200 87 245L82 289L59 345 M-15 260L85 245H228 M164 191L159 254L142 321"/>
+      <path d="M228 192Q225 211 228 245L236 366 M232 307H370 M230 272Q202 282 201 364"/>
+      <path d="M-12 172L31 233Q66 285 61 368 M74 171L33 235 M10 321Q96 339 156 331L203 348"/>
+    </g>
+    <g id="music">
+      <circle r="12" fill="#ffc736" stroke="#fffef5" stroke-width="2"/>
+      <path d="M-2 4v-9l7-2v9" stroke="#423b16" stroke-width="2" fill="none"/>
+      <g fill="#423b16">
+        <ellipse cx="-4" cy="4" rx="3" ry="2.4"/>
+        <ellipse cx="3" cy="2" rx="3" ry="2.4"/>
+      </g>
+    </g>
+    <g id="star">
+      <circle r="13" fill="#fffef5" stroke="#8f7e18" stroke-width="1.5"/>
+      <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#8f7e18"/>
+    </g>
+  </defs>
+
+  <rect width="360" height="350" fill="#f7edcd"/>
+  <path d="M0 171H109Q269 229 292 135L327 0H360V350H0Z" fill="#e3e8be"/>
+  <path d="M0 171H109Q269 229 292 135L327 0H360V350H0Z" fill="url(#dots)"/>
+  <path d="M0 0H151L127 36Q52 26 39 126L0 144Z" fill="url(#dots)"/>
+  <path d="M128 134C128 110 159 111 168 78S163 10 199 21S275 101 234 118L176 130Q144 169 128 134" fill="#abc494"/>
+  <path d="M140 129Q176 108 179 71T199 33Q266 97 225 108L170 121Q147 147 140 129" fill="none" stroke="#849b67" stroke-width="2" opacity=".6"/>
+  <path d="M0 259L36 247L57 344H0ZM236 310H360V350H236Z" fill="#d6dfac"/>
+  <path d="M104 245L161 245L144 332H68Z" fill="#eee1b3"/>
+  <use xlink:href="#roads" stroke="#ddc886" stroke-width="21"/>
+  <use xlink:href="#roads" stroke="#fffef5" stroke-width="18"/>
+
+  <g font-family="system-ui, sans-serif" font-weight="650" text-anchor="middle" fill="#555936" font-size="13">
+    <text x="53" y="176">Esplanade</text>
+    <text transform="translate(112 136) rotate(-94)">Temple Ln</text>
+    <text x="110" y="250">Cross Road</text>
+    <text transform="translate(231 226) rotate(-91)">Swan St</text>
+    <text x="295" y="312">Bliss Way</text>
+    <text x="295" y="338">GC 19</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#34381e">
+    <text x="200" y="83" text-anchor="middle">Cave</text>
+    <text x="200" y="100" text-anchor="middle">Rock</text>
+    <use xlink:href="#star" x="76" y="81"/>
+    <text x="58" y="60" text-anchor="middle">Temple</text>
+    <use xlink:href="#star" x="225" y="152"/>
+    <text x="206" y="157" text-anchor="end">Effigy</text>
+    <use xlink:href="#music" x="264" y="33"/>
+    <text x="246" y="38" text-anchor="end">6105</text>
+    <use xlink:href="#music" x="318" y="107"/>
+    <text x="327" y="136" text-anchor="middle">Abode</text>
+    <use xlink:href="#music" x="267" y="197"/>
+    <text x="261" y="224">Funkazba</text>
+  </g>
+</svg>

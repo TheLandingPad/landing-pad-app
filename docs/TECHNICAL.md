@@ -1,12 +1,12 @@
 # Technical specification · Festival companion
 
-**Proposed architecture · 12 December 2026**
+**Technical specification v0.3 · 12 December 2026**
 
 The [product requirements](PRD.md) define release scope. The [interactive mockups](../design/index.html) are standalone design fixtures. The production application, hosting and field trials are planned work.
 
 ## Architecture
 
-Publish a single static, installable PWA from a crew-owned HTTPS origin. Compile reviewed content, event configuration, map and credits into one versioned release. Run search, interaction lookup and location calculations locally. This keeps all six journeys usable with no network after setup and keeps queries out of server logs.
+Publish a single static, installable PWA from a crew-owned HTTPS origin. Compile reviewed content, event configuration, map and credits into one versioned release. Run search, interaction lookup and location calculations locally. This keeps all five journeys usable with no network after setup and keeps queries out of server logs.
 
 | Layer | Recommendation | Reason |
 | --- | --- | --- |
@@ -35,6 +35,15 @@ dist/                      generated public files only
 
 Keep private correspondence and reviewer contact details outside Git. The current design gallery stays outside the production build. Resolve approval metadata from protected review records. Prevent arbitrary files from being copied into the public directory.
 
+## Substance and combination data
+
+Use [PsychonautWiki](https://psychonautwiki.org/wiki/Main_Page) and [dose.wiki](https://dose.wiki/) as the primary sources for both profiles and combination research. Start with field-by-field curation. Keep source access in editorial work so the installed app can read a complete edition without sending lookups to either site.
+
+1. **Record coverage.** For every substance and priority pair, log both lookups by canonical ID, source, URL, revision or retrieval date, section and outcome (eligible, missing, excluded or unresolved). Record the reason for gaps without copying excluded material. Trace shared upstream references so duplicate claims count once.
+2. **Select fields before intake.** Accept only reviewed selections with documented origin. Exclude full-page imports, mixed snapshots and dose.wiki’s TripSit-derived interactions object. Treat mixed PsychonautWiki interaction sections as unresolved until each claim has independent provenance. Record the source-specific terms under the [rights policy](../CONTENT-LICENSES.md#research-and-reuse-rules). [dose.wiki reuse matrix](https://dose.wiki/docs/license) · [PsychonautWiki example](https://psychonautwiki.org/wiki/MDMA#Dangerous_interactions)
+3. **Normalise and reconcile.** Map aliases to one ID. Keep the original unit, route, formulation, range boundaries and duration phase alongside normalised values. Hold conflicting fields for review. For a pair, require explicit evidence about that combination. If neither wiki yields an eligible claim, record the gap and consult primary clinical or toxicology sources. Never infer a rating from two individual profiles.
+4. **Publish approved selections.** Require independent corroboration for safety claims. Bind evidence, adaptation terms and review to the revision hash. A source refresh creates a draft and a field diff for re-review. Keep the last approved edition active until its replacement passes validation or it expires. Emit the offline credits and source registry with the edition.
+
 ## Content contract
 
 Use immutable, lower-case IDs and ISO dates. Give event editions start and expiry instants with explicit AWST offsets. Validate all references and reject unknown fields. Proposed types below describe the minimum join keys.
@@ -51,6 +60,9 @@ type Review = {
 }
 type Source = {
   id: string
+  provider: 'psychonautwiki' | 'dose.wiki' | 'other'
+  section: string
+  upstreamSourceIds: string[]
   title: string
   author: string
   url: string
@@ -75,7 +87,8 @@ type Assessment = {
 }
 ~~~
 
-- **Profiles** contain canonical name, aliases, class, main concern, three harm reduction claims and optional time-course claims. Keep pending dose fields out of the release schema.
+- **Profiles** contain canonical name, aliases, category, short effects summary, main risk and exactly three harm reduction tips. Render category and effects first, then the route tables, risk, tips and sources. Bind each statement and numeric record to a claim and source IDs.
+- **Dose and duration** records are grouped by formulation and route. Require units and an explicit point, bounded interval or open end. Reject reversed bounds, inconsistent units and missing evidence. Store times in minutes and the reported total independently. Render one pair of semantic tables per route within Substances, with route labels in captions and row headers for categories and phases. Omit unapproved ranges and exclude the anonymous design fixture from exports.
 - **Assessments** use two different published IDs sorted lexically and joined with a delimiter forbidden in IDs. Enforce uniqueness, a controlled reviewer-approved vocabulary and null severity for insufficient evidence. A missing key renders a separate no-record state.
 - **Support, help and aftercare** use ordered claims and verified contact records with channel, area, hours and verification date. **Events** reference map hash, usage rights, surveyed controls, service coordinates, fixed or variable status, text directions and validity. Apply the same revision and review envelope to all records.
 - **Approval** binds to the digest of canonical content, referenced sources and assets, excluding signatures themselves. Any edit invalidates sign-off. Require independent editorial and rights checks plus clinical review for safety claims and event review for escalation, services and map. Require real sign-offs in the protected review log. A status string alone cannot authorise release.
@@ -87,7 +100,7 @@ Emit versioned content, local indexes, credits HTML, attribution JSON and an inv
 ## Offline lifecycle
 
 1. Serve the shell, manifest, 192 and 512 px icons, maskable variant and local fonts over HTTPS. Set manifest id, start URL and scope to the stable root with standalone display. Register the worker at the root. [Service worker requirements](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)
-2. Precache the entire P0 inventory during install, including every split chunk, font, map, list, contact and licence. Generate the inventory before injecting it into the worker to avoid self-hashing. Use release-specific keys. Fail install on missing entries, mismatched hashes or HTML returned for an asset.
+2. Precache the entire P0 inventory during install, including every split chunk, font, both map views and their directions, lists, contacts and licences. Generate the inventory before injecting it into the worker to avoid self-hashing. Use release-specific keys. Fail install on missing entries, mismatched hashes or HTML returned for an asset.
 3. Show **Saving**, **Ready offline** or **Save incomplete · Retry**. Verify active controller version and all expected cache entries through a worker message before claiming readiness. Repeat on cold launch and resume. Show the saved review date even when disconnected. Home-screen installation and browser network hints provide no proof of a complete save.
 4. Serve navigations from the active shell and hashed assets from its cache. When connected, check for worker updates on open and explicit retry. Stage the full next edition separately. Offer reload when ready, avoid interrupting help and wait for old clients to close before cleanup. Retain the working edition if installation fails. Recheck readiness in a newly installed standalone window.
 5. Check event validity locally on open, resume and expiry. Suppress expired directions and show the edition and in-person fallback. Expose a remove-download action clearing app-owned caches and registration. Explain that clearing site storage or browser eviction may require downloading again.
@@ -119,10 +132,11 @@ Confirm exact menus on supported devices. Provide ordinary browser access when i
 
 | Test | Pass condition |
 | --- | --- |
-| iPhone Safari and Android Chrome, browser and installed | Record OS/browser versions. Cold launch in flight mode with Wi-Fi off. All six journeys, help, credits, search, fonts and map work. No external requests needed. |
+| iPhone Safari and Android Chrome, browser and installed | Record OS/browser versions. Cold launch in flight mode with Wi-Fi off. Test all five journeys, including the link from Support a friend to Find Landing Pad, map and services, aftercare tips, help, credits, search and fonts. No external requests needed. |
 | Interrupted save, low storage, eviction and upgrade with two tabs | No false-ready label, no mixed releases. Retry succeeds and verified prior edition remains usable during failed upgrades. |
 | GPS allowed, denied, timeout, inaccurate, compass unavailable | Text fallback always present. Compare pins and bearings at surveyed landmarks. Confirm no coordinates leave the device. |
 | Content and expiry | Reversed pairs agree. Removed or stale content, broken citations and prohibited fields fail validation. Simulate event expiry offline. |
+| Source provenance | Test eligible fields, two references to one upstream work, incompatible units, conflicting ranges, mixed origins and missing pair evidence. Block ineligible fields and confirm that credits survive offline. |
 | Accessibility and stress | VoiceOver, TalkBack, keyboard, 200% text, 320 px reflow, daylight and night checks. Run the five-person tasks in the PRD. |
 | Distribution | Scan the printed QR code on a fresh device while online. Verify the public URL and wait for **Ready offline**. Close the app, disconnect and reopen the saved edition. Rehearse a withdrawal. |
 

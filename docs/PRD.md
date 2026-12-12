@@ -1,6 +1,6 @@
 # The Landing Pad · Festival companion
 
-**Product requirements v0.2 · 12 December 2026 · Crew discussion draft**
+**Product requirements v0.3 · 12 December 2026 · Crew discussion draft**
 
 Refines the 23 November v0.1 proposal. The publisher, event authorisation and reviewing team are open decisions.
 
@@ -10,7 +10,7 @@ Landing Pad is a harm reduction and peer support theme camp. Blazing Swan is the
 
 ## Release decision
 
-Publish a free mobile web app at one public HTTPS address. The first download and updates require internet access. Once the device shows **Ready offline**, all six journeys must work without a network. Give volunteers and attendees the same reviewed material. Keep each journey one tap from home, with **Get help now** always in reach.
+Publish a free mobile web app at one public HTTPS address. The first download and updates require internet access. Once the device shows **Ready offline**, all five journeys must work without a network. Give volunteers and attendees the same reviewed material. Keep each journey one tap from home, with **Get help now** always in reach.
 
 | Moment | Task | Observable success |
 | --- | --- | --- |
@@ -22,11 +22,30 @@ Publish a free mobile web app at one public HTTPS address. The first download an
 
 Measure these tasks through observed sessions with consent. Collect task outcomes and usability issues only. Keep substance choices, health details and locations out of notes and telemetry.
 
+## Primary data sources
+
+Use [PsychonautWiki](https://psychonautwiki.org/wiki/Main_Page) and [dose.wiki](https://dose.wiki/) as the two primary references for substance profiles and combination research. Check both for each launch profile and priority pair, documenting coverage and gaps. Track the specific page, revision, field and upstream origin. Verify safety claims independently with clinical, toxicology and Australian harm reduction references before publication.
+
+| Content | Editorial decision |
+| --- | --- |
+| Substance profiles | Compare aliases, category, effects, risks and route-specific dose and timing data. Match formulation, units and route before comparing values. Refer disagreements to the reviewer and omit unresolved figures. |
+| Combinations | Use eligible pair-specific evidence and trace its citations. Retain the TripSit exclusion. dose.wiki’s combination ratings come from TripSit and some PsychonautWiki interaction sections have mixed origins. Accept only independently traceable material. If both sources lack eligible data, document the gap and use independently checked clinical evidence or leave the pair unassessed. |
+| Review and credits | Keep source terms with each field, credit adaptations offline and require sign-off on the exact revision. The prototype’s Australian-source drafts and anonymous example figures require separate evaluation before release. |
+
+See the [rights register](../CONTENT-LICENSES.md#research-and-reuse-rules), [dose.wiki exceptions](https://dose.wiki/docs/license) and [PsychonautWiki interaction notice](https://psychonautwiki.org/wiki/MDMA#Dangerous_interactions).
+
 ## Required journeys · P0
 
 ### 1. Support a friend and Get help now
 
-Show the urgent path above the first scroll, ahead of explanatory text. Use short prompts around presence, listening without judgement, consent, reducing stimulation and bringing in help. Let the person choose what feels comfortable. Keep the first action visible at 320 × 568 CSS pixels at default text size.
+Start directly with the Medics prompt. Keep the entire first prompt and **Get help now** visible at 320 × 568 CSS pixels at default text size. Use one icon per prompt. Link the final prompt directly to **Find Landing Pad**. Respect the person’s choices and consent throughout.
+
+- If there are concerning physical symptoms or immediate safety concerns, contact the Medics.
+- Move somewhere quieter and less stimulating.
+- Stay with someone you trust.
+- Speak calmly and reassuringly.
+- Avoid crowding, judging or overwhelming the person with questions.
+- Ask The Landing Pad for support.
 
 The help screen must show how to reach Rangers and Medics in person, what to do when a call cannot connect and when to seek emergency assistance. In Australia, display **000** for emergencies alongside a clearly labelled dialler action. The user initiates the call. The app cannot dispatch help, transmit location or confirm a response. Obtain event medical and safety approval for all escalation language and indicators. [Australian emergency calls](https://www.acma.gov.au/emergency-calls) · [WHO psychological first aid reference](https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf#page=29)
 
@@ -34,25 +53,29 @@ The help screen must show how to reach Rangers and Medics in person, what to do 
 
 ### 2. Find Landing Pad
 
+The design prototype uses two simplified views of the [2026 Blazing Swan map](https://blazingswan.com.au/event-map). Treat this as a historical reference. Confirm the current layout, service locations, music camps and rights for each release.
+
 Open directly on the approved camp pin with written directions from a recognisable landmark, road names and a Ranger fallback. Show the event and year. Offer an explicit location button. With permission, show the fix accuracy, approximate straight-line distance and cardinal bearing. Only use a heading arrow when reliable. With stale or poor accuracy, missing compass, denial or timeout, leave the map and text usable and explain what changed.
 
-**Pass when** someone can locate the camp without a permission prompt. Check actual bearings and landmarks in the field. Never imply a safe walking route.
+Keep both views on this screen. **Close-up** shows camp and nearby services. **Wider map** places camp relative to named music camps, major art and connecting streets. Keep the same orientation, camp marker and shared road names in both. Provide text directions for each view.
 
-### 3. Festival map and services
+Use the same authorised offline edition for camp, Rangers, medical services, water, toilets and agreed services. Below the camp directions, include an accessible list with landmark descriptions, hours and fixed or variable status. Selecting a service focuses its map entry. Distinguish scheduled hours from live availability. Hide outdated directions and pins outside the approved validity window. Keep general support and aftercare accessible.
 
-Use the same authorised offline map for camp, Rangers, medical services, water, toilets and agreed services. Include an accessible list with landmark descriptions, hours and fixed or variable status. Selecting a service focuses its map entry. Distinguish scheduled hours from live availability. Hide outdated directions and pins outside the approved validity window. Keep general support and aftercare accessible.
+**Pass when** someone can locate camp and services from Home or Support a friend without a permission prompt or reading the image. A visitor starting at a music camp can switch from the wider map to the close-up offline and recognise the same junction. Maps, list and help must agree on the event edition. Check bearings and landmarks in the field and obtain sign-off for every pin. Never imply a safe walking route.
 
-**Pass when** map, list and help agree on the same event edition, every pin has event sign-off and all services can be found without reading the image.
-
-### 4. Substances
+### 3. Substances
 
 Start the research queue with alcohol, cannabis, cocaine, dexamphetamine, DMT, GHB, ketamine, LSD, MDMA, mushrooms (psilocybin), oxycodone and diazepam (Valium). Confirm names, aliases and group boundaries with reviewers. Ship the approved subset. Search names and aliases locally, browse by class and offer a clear empty state.
 
-Lead with class, main concern and three short harm reduction points. Put onset, total duration, uncertainty, sources and review date in expandable detail. The draft’s route-specific dose ranges require an explicit crew decision, evidence, units, context and qualified review before inclusion. Leave those fields unpublished pending that decision. Exclude personalised recommendations and calculators.
+Selecting a substance updates the profile directly on the Substances page. Lead with its category and a short description of possible effects. Embed the **Dose** and **Duration** tables in the page, followed by the **Main risk**, three practical harm reduction tips, limitations, evidence and review date. Keep risk and tips visible even when numerical information is unavailable. Exclude personalised recommendations and calculators.
 
-**Pass when** search, browsing, detail and citations work offline, aliases resolve to one record and every displayed claim has a reviewed source trail.
+- **Dose** — Display the route of administration next to the heading. List each supported category beside its exact value or range and unit. For multiple routes, repeat the pair of tables with the route beside both headings.
+- **Duration** — Put the reported total in the first row. Show onset, come up, peak, offset and after effects where supported. Label minutes or hours explicitly. Individual phases may overlap. Never derive a total by adding them.
+- **Review** — Publish only values with evidence for the named substance, formulation and route, qualified sign-off and crew approval. When data is missing, say so. The unassigned example in the design preview is for layout review only.
 
-### 5. Interactions
+**Pass when** search, browsing, detail and citations work offline, aliases resolve to one record and every displayed claim has a reviewed source trail. Visitors can read every route’s values on the same page. Switching profiles must clear previous ranges.
+
+### 4. Interactions
 
 Choose two distinct entries from the published set. A+B and B+A resolve identically. Let people change either choice or clear both. Keep choices in memory for the current screen only.
 
@@ -62,17 +85,27 @@ Choose two distinct entries from the published set. A+B and B+A resolve identica
 | Reviewed, evidence insufficient | State the uncertainty, what was reviewed, date and sources. Omit a severity rating. |
 | Reviewed concern | Lead with the main concern. Show severity, evidence confidence, limitations and citations separately. |
 
-“High concern” and “Caution” are proposals for review. Address individual variation, unknown contents and potency. Avoid reassuring colour codes, permission to combine, treatment advice and extrapolation from similar pairs. Build the dataset independently from primary and clinical sources. Exclude all direct and indirect TripSit material at acquisition, including interaction fields embedded in otherwise eligible sources.
+“High concern” and “Caution” are proposals for review. Address individual variation, unknown contents and potency. Avoid reassuring colour codes, permission to combine, treatment advice and extrapolation from similar pairs. Follow the [primary data sources](#primary-data-sources) policy. Reviewers assign severity and confidence independently for each pair.
 
 **Pass when** every selectable pair in both orders shows the correct state, duplicate selection is prevented and a missing record cannot inherit the previous result. For twelve profiles, test all 66 unique pairs. Full research coverage is optional. Publish an initial crew-approved set of assessments before enabling the public explorer.
 
-### 6. Aftercare
+### 5. Aftercare
 
-Use plain language that acknowledges difficult experiences may continue after a festival. Include a short description, geographic coverage, hours, phone number in text, website where available, last verification date and a route to urgent help. Label actions that need phone service or internet access.
+Keep urgent signs visible before the everyday tips. Use short, practical suggestions for the first days back home. The following draft content needs clinical review before release.
+
+| Topic | Draft guidance | Research reference |
+| --- | --- | --- |
+| Get urgent help | Call 000 for an ambulance if someone is struggling to breathe, having a seizure or hard to wake. | [Healthdirect · Drug overdose](https://www.healthdirect.gov.au/healthy-living/alcohol-and-drugs/drug-overdose) |
+| Rest and connection | Make time for quiet rest and check in with someone you trust. Include an example of how to start a conversation. | [Alcohol and Drug Foundation · After partying](https://adf.org.au/insights/alcohol-drugs-partying/) |
+| Appetite | If a full meal feels difficult, try a small snack such as a banana, yoghurt or wholegrain toast. | [Healthdirect · Changes to your appetite](https://www.healthdirect.gov.au/symptoms/changes-to-your-appetite) |
+| Water | Sip water and avoid drinking large amounts at once. | [NSW Health · Stay OK at Music Festivals](https://yourroom.health.nsw.gov.au/stayok) |
+| Ongoing concerns | Encourage a GP conversation if low mood, anxiety or changes in sleep are worrying, worsening or affecting daily life. | [Healthdirect · Signs of mental health issues](https://www.healthdirect.gov.au/symptoms/signs-of-mental-health-issues) |
+
+For each support service, include a short description, geographic coverage, hours, phone number in text, website where available and last verification date. Label actions that need phone service or internet access.
 
 Start the verification queue with Lifeline, Beyond Blue, WA’s Mental Health Emergency Response Line and Rurallink. The earlier draft grouped Peel with all regional WA. Record Perth and Peel separately and check regional and remote hours against Rurallink. Confirm the appropriate service for the event location. [WA Health MHERL](https://emhs.health.wa.gov.au/Hospitals-and-Services/Mental-Health-Alcohol-and-Other-Drugs/Inpatient-and-Other-Services/MHERL) · [Rurallink](https://emhs.health.wa.gov.au/Hospitals-and-Services/Mental-Health-Alcohol-and-Other-Drugs/Inpatient-and-Other-Services/Rurallink)
 
-**Pass when** a named editor has manually verified every published contact before the event and a visitor can read the details offline. Never suggest that crew monitor requests through the app.
+**Pass when** a visitor can read tips, urgent signs, GP guidance and contacts offline and identify when to call 000. A named editor must manually verify every published contact before the event. Never suggest that crew monitor requests through the app.
 
 ## Shared requirements
 
@@ -95,7 +128,7 @@ Start the verification queue with Lifeline, Beyond Blue, WA’s Mental Health Em
 | --- | --- |
 | Crew mandate | Name publisher, responsible organisation, domain and repository custodians, content leads, medical reviewers, release owner and backup. Confirm relationship with Blazing Swan Incorporated, permission for brand and map use, volunteer scope, WA legal review and insurance position before publication. |
 | Prototype | At least five prospective users, including attendees and volunteers, attempt help and wayfinding unaided. Record completion, hesitation and incorrect interpretations. Fix and retest any missed escalation, misleading location or false assurance. |
-| Editorial review | Agree launch subset, priority pairs, dose-field decision and terminology. Approve all shipped revisions, licences, contacts, credits, privacy notice and corrections path. |
+| Editorial review | Agree launch subset, priority pairs, route-specific dose evidence and terminology. Approve all shipped revisions, licences, contacts, credits, privacy notice and corrections path. |
 | Field validation | Pass the [device and release matrix](TECHNICAL.md#release-matrix). Verify a fresh online download followed by an offline cold launch on iPhone and Android. Resolve every safety-critical failure before release. |
 | Festival release | Named publisher authorises the exact build. Verify live QR destination, printed fallback, support handover and withdrawal procedure. Record next review date. |
 
