@@ -76,6 +76,7 @@ h2:focus { outline: none; }
 .hero :is(h1, h2) { margin-top: 4px; font-size: clamp(1.9rem, 9.5cqw, 2.4rem); }
 .hero p { margin-top: 2px; color: var(--quiet); font-weight: 700; }
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); padding: 18px var(--gutter) 6px; }
+.grid > .help { grid-column: 1 / -1; }
 .tile {
   display: grid;
   grid-template-columns: 1fr auto;

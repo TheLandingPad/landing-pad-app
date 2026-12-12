@@ -33,6 +33,7 @@
   flex-direction: column;
   gap: 0;
   padding: 6px var(--gutter);
+  padding-bottom: max(6px, env(safe-area-inset-bottom));
 }
 .home-links a {
   display: flex;

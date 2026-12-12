@@ -21,7 +21,10 @@ function home() {
       ${icon(symbol)}${icon('arrow-right')}<span>${label}</span>
     </button>`);
   return `<div class="hero">${logo}<h2>The Landing Pad</h2><p>Psycare at Blazing Swan</p></div>
-    <div class="grid">${tiles.join('')}</div>
+    <div class="grid">
+      <button class="help" data-go="help">${icon('life-buoy')} Get help now</button>
+      ${tiles.join('')}
+    </div>
     <button class="link centre" data-go="about">${icon('info')} About this guide</button>`;
 }
 
@@ -249,7 +252,7 @@ function show(phone, page, focus = false) {
     <div class="bar"><button data-go="home">${icon('arrow-left')} Home</button>${logo}</div>
     <div class="content"><h2>${heading}</h2>${pages[page][1]()}</div>`;
   phone.innerHTML = `<div class="scroll">${content}</div>
-    ${page === 'help' ? '' : `<div class="dock">
+    ${atHome || page === 'help' ? '' : `<div class="dock">
       <button class="help" data-go="help">${icon('life-buoy')} Get help now</button></div>`}`;
   if (focus) {
     const title = phone.querySelector('h2');

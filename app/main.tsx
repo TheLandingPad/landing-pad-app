@@ -27,6 +27,13 @@ const destinations = [
 const approach = { path: '/our-approach', title: 'Our approach to drug harm reduction', screen: OurApproach };
 const pages = [...destinations, approach];
 
+function HelpButton() {
+  const navigate = useNavigate();
+  return <button className="help" onClick={() => navigate('/help')}>
+    <LifeBuoy className="icon" aria-hidden /> Get help now
+  </button>;
+}
+
 function Home() {
   const navigate = useNavigate();
   return <>
@@ -36,6 +43,7 @@ function Home() {
       <p>Psycare at Blazing Swan</p>
     </div>
     <div className="grid">
+      <HelpButton />
       {destinations.map(({ path, title, icon: Icon, tint }) =>
         <button key={path} className={`tile ${tint}`} onClick={() => navigate(path)}>
           <Icon className="icon" aria-hidden /><ArrowRight className="icon" aria-hidden />
@@ -104,18 +112,20 @@ function App() {
     scroll.current?.focus({ preventScroll: true });
   }, [pathname, title]);
 
+  const statusBar = <header className="status-bar">
+    <span>Crew draft</span>
+    <button onClick={() => navigate('/about')} aria-label={`Offline settings · ${offline.status}`}>
+      {offline.status === 'Ready offline' ? <CircleCheck aria-hidden /> : <CloudDownload aria-hidden />}
+      <span role="status">{offline.status}</span>
+    </button>
+    <button aria-label={night ? 'Use day colours' : 'Use night colours'} onClick={() => setNight(!night)}>
+      {night ? <Sun aria-hidden /> : <Moon aria-hidden />}
+    </button>
+  </header>;
+
   return <div className="app" data-theme={night ? 'night' : 'day'}>
     <div className="shell">
-      <header className="status-bar">
-        <span>Crew draft</span>
-        <button onClick={() => navigate('/about')} aria-label={`Offline settings · ${offline.status}`}>
-          {offline.status === 'Ready offline' ? <CircleCheck aria-hidden /> : <CloudDownload aria-hidden />}
-          <span role="status">{offline.status}</span>
-        </button>
-        <button aria-label={night ? 'Use day colours' : 'Use night colours'} onClick={() => setNight(!night)}>
-          {night ? <Sun aria-hidden /> : <Moon aria-hidden />}
-        </button>
-      </header>
+      {title && statusBar}
       <main className="scroll" tabIndex={-1} ref={scroll}>
         {title ? <>
           <div className="bar">
@@ -128,13 +138,9 @@ function App() {
             {help && <Help />}
             {about && <About {...offline} />}
           </div>
-        </> : <Home />}
+        </> : <>{statusBar}<Home /></>}
       </main>
-      {!help && <div className="dock">
-        <button className="help" onClick={() => navigate('/help')}>
-          <LifeBuoy className="icon" aria-hidden /> Get help now
-        </button>
-      </div>}
+      {title && !help && <div className="dock"><HelpButton /></div>}
     </div>
   </div>;
 }

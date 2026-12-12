@@ -44,6 +44,13 @@ test('crew guide survives offline reopening and detects missing or damaged maps'
   const status = label => page.locator('header').getByText(label, { exact: true }).waitFor();
   await page.goto(url);
   await status('Ready offline');
+  const main = page.getByRole('main');
+  const homeHelp = main.getByRole('button', { name: 'Get help now', exact: true });
+  const homeHelpBox = await homeHelp.boundingBox();
+  assert.ok(homeHelpBox && homeHelpBox.y + homeHelpBox.height <= 568);
+  await homeHelp.click();
+  await page.getByRole('heading', { name: 'Get help now', exact: true }).waitFor();
+  await click('Home');
   const approachTitle = 'Our approach to drug harm reduction';
   const approachLink = () => page.getByRole('link', { name: approachTitle, exact: true }).click();
   const approachHeading = page.getByRole('heading', { name: approachTitle, exact: true });
@@ -56,7 +63,6 @@ test('crew guide survives offline reopening and detects missing or damaged maps'
   await page.reload();
   await status('Ready offline');
   await approachHeading.waitFor();
-  const main = page.getByRole('main');
   assert.ok(await main.evaluate(element => element.scrollWidth <= element.clientWidth));
   await click('Use night colours');
   assert.equal(await page.locator('.app').getAttribute('data-theme'), 'night');
