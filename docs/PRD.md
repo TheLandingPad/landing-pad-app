@@ -4,6 +4,8 @@
 
 Refines the 23 November v0.1 proposal. The publisher, event authorisation and reviewing team are open decisions.
 
+**Crew build 0.1** implements the five journeys and offline saving for [local testing](../README.md#run-the-app). It uses historical maps and draft profiles. The release criteria below still require field trials and editorial approval.
+
 At a festival, a person supporting a distressed friend should be able to open their phone, find immediate help and read a few calm prompts even when mobile data drops out. The same pocket guide should help them find the camp, understand uncertainty about substances, and find support after going home.
 
 Landing Pad is a harm reduction and peer support theme camp. Blazing Swan is the first proposed event. Rangers and Medics remain the people to involve for onsite escalation. Publishing this guide requires their input and the responsible organisation’s approval.

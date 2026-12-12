@@ -4,11 +4,25 @@ A free festival companion for people looking for peer support, harm reduction in
 
 **First release.** Visitors will open the public website before the festival and wait for **Ready offline**. The saved guide, search and map will then work without internet. First-time setup without internet is a follow-up.
 
-**Crew review · December 2026.** This repository contains the product brief, technical plan and an interactive design prototype. Find Landing Pad includes two locally bundled views of the 2026 layout for design review. Event authorisation, clinical sign-off and the production PWA are pending. [Blazing Swan event map](https://blazingswan.com.au/event-map)
+**Crew build 0.1 · December 2026.** The installable app now covers all five journeys. It includes twelve draft profiles and two historical views of the [Blazing Swan 2026 map](https://blazingswan.com.au/event-map). Current event directions, clinical review and publication approval are pending. No dose ranges or pair assessments are approved.
 
 [![Home, peer support and wayfinding mockups](design/mockups.png)](design/index.html)
 
-## Try the prototype
+## Run the app
+
+Use Node.js 24 and npm. From the repository root, build and serve a local copy.
+
+~~~sh
+npm ci
+npm run build
+npm run preview
+~~~
+
+Open the local URL Vite prints. Wait for **Ready offline**, switch the browser offline, then reopen the same URL and switch between both map views. Tap the saved status for installation instructions and **Save again**. The app’s emergency call link opens the phone dialler. Leave it untouched during testing.
+
+Use `npm run dev` for live editing with offline saving disabled. Run `npm test` with Google Chrome installed to rebuild and exercise the saved guide in a fresh browser context. The test checks all five journeys offline, removes and corrupts a cached map, then verifies recovery.
+
+## Try the design prototype
 
 Open [design/index.html](design/index.html) locally in a browser. Fonts, icons and artwork are bundled. On macOS, run this from the repository root.
 
@@ -20,7 +34,7 @@ On a wide screen, use each phone independently. On a narrow screen, start from H
 
 In **Find Landing Pad**, select **Wider map** to see the [music camps and landmarks](design/wider-map.png). Switch to **Close-up** for the Swan Street junction, Rangers and Medics.
 
-Choose **Design system** to inspect the type, palette and reusable patterns. The prototype simulates location denial, uses sample content and leaves calls inactive. Offline installation and real event navigation are specified for the production build.
+Choose **Design system** to inspect the type, palette and reusable patterns. The prototype simulates location denial, uses sample content and leaves calls inactive. The crew app shares the artwork and [component styles](design/components.css). It saves both maps offline and never requests your location.
 
 Open **Substances** to see the [example profile](design/substance-profile.png). Use the selector to search by name or alias. Each named draft includes a category, effects, a main risk, three harm reduction tips and research links. Only the anonymous example displays the unverified figures from the design reference.
 
@@ -37,7 +51,7 @@ Open **Substances** to see the [example profile](design/substance-profile.png). 
 
 Start with a specific task from the PRD. For UI changes, include a narrow-screen example and check day and night modes. For substance and combination research start with [PsychonautWiki](https://psychonautwiki.org/wiki/Main_Page) and [dose.wiki](https://dose.wiki/). Provide the claim, source revision, rights and provenance for review. Exclude all TripSit material, including indirect derivatives. Keep real incident details and personal information out of issues and fixtures.
 
-The proposed first build is a React and TypeScript PWA with local search, static reviewed content and a versioned offline map. The first field milestone is to reopen the complete guide in flight mode on iPhone and Android.
+The first field milestone is to reopen the complete guide in flight mode on iPhone and Android, both installed and in the browser.
 
 ## Licence
 

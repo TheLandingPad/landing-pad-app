@@ -1,0 +1,25 @@
+{
+  "name": "The Landing Pad · Crew build",
+  "short_name": "Landing Pad",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffff9",
+  "theme_color": "#5c5f30",
+  "lang": "en-AU",
+  "scope": "/",
+  "id": "/",
+  "icons": [
+    {
+      "src": "/lotus-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/lotus-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

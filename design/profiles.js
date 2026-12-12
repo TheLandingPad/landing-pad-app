@@ -3,7 +3,7 @@ const festivalGuide = ['NSW Health · Stay OK at Music Festivals', 'https://your
 const peerSupport = ['Alcohol and Drug Foundation · Trip sitting', 'https://adf.org.au/insights/trip-sitting/'];
 const emergencyGuide = ['Alcohol and Drug Foundation · Drug emergencies', 'https://adf.org.au/reducing-risk/overdose-drug-emergencies/'];
 
-const substanceDrafts = {
+globalThis.substanceDrafts = {
   Alcohol: {
     category: 'Depressant',
     effects: 'You may feel more relaxed. Your reactions slow down and it can be harder to keep your balance.',

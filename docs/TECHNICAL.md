@@ -2,7 +2,17 @@
 
 **Technical specification v0.3 · 12 December 2026**
 
-The [product requirements](PRD.md) define release scope. The [interactive mockups](../design/index.html) are standalone design fixtures. The production application, hosting and field trials are planned work.
+The [product requirements](PRD.md) define release scope. Keep the [interactive mockups](../design/index.html) as standalone design fixtures.
+
+## Crew build 0.1
+
+The [local build](../README.md#run-the-app) uses React, TypeScript, hash routes and Vite. It shares styles, artwork and twelve profile drafts with the design gallery. The app omits the anonymous dose example, keeps all pair assessments unknown and uses two local historical SVGs without location access.
+
+The [worker](../app/sw.ts) saves the static build as one batch with per-file SHA-256 checks. A digest of the inventory identifies the cache. The controlling worker verifies the saved bytes on launch and resume. [Chrome tests](../tests/offline.test.mjs) exercise offline reopen and repair. The manifest and app icons live in `public/`. Serve the build at the origin root.
+
+The npm override limits the `glob` upgrade to Workbox’s build-time file scanner. Revisit it when Workbox updates its dependency. Run `npm audit` and `npm test` after scanner changes to check the dependency tree and compare the saved inventory with the build output.
+
+The following sections describe the production target. The reviewed content exporter, event expiry, location features, update prompt, download removal, hosting and device trials remain open.
 
 ## Architecture
 
@@ -11,10 +21,10 @@ Publish a single static, installable PWA from a crew-owned HTTPS origin. Compile
 | Layer | Recommendation | Reason |
 | --- | --- | --- |
 | Toolchain | Active Node.js LTS, npm lockfile, TypeScript strict mode, Vite | Reproducible clean installs and small hashed static bundles. Pin supported versions at implementation. |
-| UI | React, React Router with hash routes, CSS Modules using [tokens](../design/tokens.css), Lucide | Share components and focus handling. Serve all routes from one cached document. Route names describe screens only. |
+| UI | React, React Router with hash routes, [shared CSS](../design/components.css) using [tokens](../design/tokens.css), Lucide | Share components and focus handling. Serve all routes from one cached document. Route names describe screens only. |
 | Content | Reviewed JSON, Zod strict schemas, build-time Node scripts | One source for types, validation, credits and static indexes. Render structured text through React. |
 | Search | In-memory array of normalised aliases and classes, Map keyed by sorted pair IDs | The initial twelve profiles fit a simple filter. Never write searches to history, storage or URLs. |
-| Offline | vite-plugin-pwa with Workbox injectManifest, workbox-precaching and workbox-routing | Custom readiness check, guarded activation and explicit list of offline files. [Plugin guide](https://vite-pwa-org.netlify.app/guide/inject-manifest.html) |
+| Offline | vite-plugin-pwa with Workbox injectManifest, Cache Storage and a custom service worker | Verify every saved file, guard activation and keep an explicit inventory. [Plugin guide](https://vite-pwa-org.netlify.app/guide/inject-manifest.html) |
 | Maps | Local georeferenced WebP with accessible HTML controls, SVG overlay, d3-zoom for pan and zoom, @turf/distance and @turf/bearing | Avoid tile servers and external APIs. Support touch, keyboard and text directions. |
 | Tests | Vitest, Testing Library, Playwright with axe-core, manual phone trials | Cover content gates, offline upgrades, accessibility, permissions and actual sensor behaviour. |
 | Distribution | GitHub Actions, Cloudflare Pages Direct Upload | Publish one verified release over HTTPS. Devices download it while connected and serve the saved files locally when offline. |
@@ -24,7 +34,8 @@ Use a project GitHub organisation, named maintainers, protected release branches
 ## Proposed production layout
 
 ~~~text
-app/                       React routes, components, worker and web manifest
+app/                       React routes, components and worker
+public/                    web manifest and app icons
 content/original/          crew-authored records
 content/licensed/          permitted adaptations with individual terms
 content/research/          publishable evidence and provenance registry

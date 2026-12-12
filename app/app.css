@@ -1,0 +1,44 @@
+.app {
+  display: grid;
+  justify-items: center;
+  background: var(--canvas);
+  color: var(--ink);
+}
+.shell {
+  width: min(100%, 480px);
+  min-width: 0;
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  box-shadow: 0 0 44px #4c462212;
+  container-type: inline-size;
+}
+.status-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: env(safe-area-inset-top) 8px 0 var(--gutter);
+  color: var(--brand);
+  gap: 4px;
+  font-size: .875rem;
+  font-weight: 700;
+  border-bottom: 1px solid var(--line);
+}
+.status-bar > span { margin-right: auto; }
+.status-bar button { min-width: 48px; gap: 6px; }
+.status-bar svg { width: 19px; height: 19px; }
+.scroll:focus { outline: none; }
+.dock { padding-bottom: max(14px, env(safe-area-inset-bottom)); }
+.call { margin-top: 14px; }
+.content h2 + p { margin-top: 6px; }
+@media (max-height: 760px) {
+  .tile { min-height: 80px; padding-block: 10px; }
+  .landscape { padding-block: 10px 49px; background-size: 100% 50px; }
+  .landscape .lotus { width: 21%; }
+}
+@container (max-width: 19rem) {
+  .status-bar { font-size: .8rem; }
+  h1, .landscape h1 { font-size: 1.4rem; }
+}
